@@ -1,0 +1,410 @@
+<resources>
+    <string name="app_name">OS Launcher</string>
+
+    <!-- Common -->
+    <string name="search_placeholder">खोजें</string>
+    <string name="done_button">हो गया</string>
+    <string name="cancel_button">रद्द करें</string>
+    <string name="save_button">सहेजें</string>
+    <string name="off_button">बंद</string>
+    <string name="add_button">जोड़ें</string>
+    <string name="open_button">खोलें</string>
+    <string name="clear_button">साफ़ करें</string>
+    <string name="default_button">डिफ़ॉल्ट</string>
+    <string name="reset_all_button">सब रीसेट करें</string>
+    <string name="delete_button">हटाएं</string>
+
+    <!-- Categories -->
+    <string name="cat_social">सोशल</string>
+    <string name="cat_productivity">उत्पादकता और वित्त</string>
+    <string name="cat_entertainment">मनोरंजन</string>
+    <string name="cat_creativity">रचनात्मकता</string>
+    <string name="cat_utilities">उपयोगिताएं</string>
+    <string name="cat_games">गेम्स</string>
+    <string name="cat_information">सूचना और पठन</string>
+    <string name="cat_shopping">खरीदारी और भोजन</string>
+    <string name="cat_other">अन्य</string>
+
+    <!-- Glass Styles & Icon Finishes & Shapes -->
+    <string name="glass_clear_name">लिक्विड क्लियर</string>
+    <string name="glass_clear_short">क्लियर</string>
+    <string name="glass_clear_sub">चमकदार किनारों वाला पारदर्शी क्रिस्टल ग्लास</string>
+    <string name="glass_dark_name">लिक्विड डार्क</string>
+    <string name="glass_dark_short">डार्क</string>
+    <string name="glass_dark_sub">हाई कंट्रास्ट के लिए गहरा स्मोक्ड ओब्सीडियन ग्लास</string>
+    <string name="glass_light_name">लिक्विड फ्रॉस्ट</string>
+    <string name="glass_light_short">फ्रॉस्ट</string>
+    <string name="glass_light_sub">चमकदार फ्रॉस्टेड पर्ल ग्लास</string>
+
+    <string name="icon_finish_vivid">विविड iOS</string>
+    <string name="icon_finish_liquid">लिक्विड ग्लास</string>
+
+    <string name="shape_squircle">स्क्विर्कल</string>
+    <string name="shape_circle">गोलाकार</string>
+    <string name="shape_rounded">गोलाकार कोने</string>
+    <string name="shape_gem">रत्न</string>
+    <string name="shape_teardrop">बूंद</string>
+    <string name="shape_leaf">पत्ता</string>
+    <string name="shape_global_fmt">वैश्विक (%1$s)</string>
+
+    <!-- Widgets -->
+    <string name="widget_weather_name">घड़ी और स्थिति</string>
+    <string name="widget_weather_desc">लाइव समय, दिनांक, बैटरी और फ़ोकस स्थिति</string>
+    <string name="widget_media_name">अभी चल रहा है</string>
+    <string name="widget_media_desc">होम स्क्रीन से ही संगीत प्लेबैक नियंत्रित करें</string>
+    <string name="widget_calendar_name">कैलेंडर</string>
+    <string name="widget_calendar_desc">वर्तमान दिन, दिनांक और मासिक दृश्य</string>
+    <string name="widget_battery_name">बैटरी</string>
+    <string name="widget_battery_desc">लाइव डिवाइस पावर रिंग और चार्जिंग स्थिति</string>
+    <string name="widget_storage_name">डिवाइस स्टोरेज</string>
+    <string name="widget_storage_desc">आंतरिक स्टोरेज क्षमता और खाली स्थान</string>
+    <string name="widget_photos_name">फ़ोटो शफ़ल</string>
+    <string name="widget_photos_desc">आपकी होम स्क्रीन पर चुनिंदा आर्टवर्क गैलरी कार्ड</string>
+    <string name="widget_notes_name">त्वरित नोट्स</string>
+    <string name="widget_notes_desc">सीधे होम स्क्रीन पर इंटरैक्टिव चेकलिस्ट</string>
+
+    <!-- Wallpapers -->
+    <string name="wallpaper_aurora">सिल्क वेव्स</string>
+    <string name="wallpaper_sunset">गोल्डन ड्यून्स</string>
+    <string name="wallpaper_emerald">अल्पाइन ऑरोरा</string>
+    <string name="wallpaper_titanium">स्पेस टाइटेनियम</string>
+    <string name="wallpaper_custom">कस्टम</string>
+    <string name="home_wallpaper_cd">होम स्क्रीन वॉलपेपर</string>
+    <string name="lock_wallpaper_cd">लॉक स्क्रीन वॉलपेपर</string>
+
+    <!-- Lock Clock & Notifications Modes -->
+    <string name="clock_style_classic">क्लासिक</string>
+    <string name="clock_style_editorial">एडिटोरियल</string>
+    <string name="clock_style_rounded">राउंडेड</string>
+    <string name="clock_style_liquid">लिक्विड ग्लास</string>
+    <string name="clock_tint_crystal">क्रिस्टल</string>
+    <string name="clock_tint_sky">आकाश</string>
+    <string name="clock_tint_gold">स्वर्ण</string>
+    <string name="clock_tint_aurora">ऑरोरा</string>
+    <string name="clock_tint_rose">गुलाब</string>
+    <string name="notif_mode_stack">स्टैक</string>
+    <string name="notif_mode_list">सूची</string>
+    <string name="notif_mode_count">संख्या</string>
+
+    <!-- Built-in iOS Icons -->
+    <string name="ios_icon_safari">Safari</string>
+    <string name="ios_icon_app_store">App Store</string>
+    <string name="ios_icon_phone">फ़ोन</string>
+    <string name="ios_icon_messages">संदेश</string>
+    <string name="ios_icon_contacts">संपर्क</string>
+    <string name="ios_icon_camera">कैमरा</string>
+    <string name="ios_icon_photos">फ़ोटो</string>
+    <string name="ios_icon_mail">मेल</string>
+    <string name="ios_icon_maps">मानचित्र</string>
+    <string name="ios_icon_calendar">कैलेंडर</string>
+    <string name="ios_icon_clock">घड़ी</string>
+    <string name="ios_icon_notes">नोट्स</string>
+    <string name="ios_icon_files">फ़ाइलें</string>
+    <string name="ios_icon_calculator">कैलकुलेटर</string>
+    <string name="ios_icon_settings">सेटिंग्स</string>
+    <string name="ios_icon_music">संगीत</string>
+    <string name="ios_icon_voice_memos">वॉइस मेमो</string>
+    <string name="ios_icon_tv">TV</string>
+    <string name="ios_icon_weather">मौसम</string>
+    <string name="ios_icon_health">स्वास्थ्य</string>
+    <string name="ios_icon_translate">अनुवाद</string>
+    <string name="ios_icon_native">मूल</string>
+
+    <!-- Default Layout & Notes -->
+    <string name="default_quick_note_1">नाम, आकार या आइकन बदलने के लिए किसी भी आइकन को दबाकर रखें</string>
+    <string name="default_quick_note_2">Spotlight खोज और कैलकुलेटर के लिए नीचे स्वाइप करें</string>
+    <string name="default_quick_note_3">ऐप लाइब्रेरी देखने के लिए दाईं ओर स्वाइप करें</string>
+    <string name="default_folder_utilities">उपयोगिताएं</string>
+    <string name="default_folder_title">फ़ोल्डर</string>
+
+    <!-- Home Screen, Dock & Island -->
+    <string name="spotlight_search_cd">Spotlight खोज</string>
+    <string name="app_library_page_cd">ऐप लाइब्रेरी पृष्ठ</string>
+    <string name="dock_empty_hint">Dock में पिन करने के लिए किसी भी ऐप को दबाकर रखें</string>
+    <string name="os_settings_label">OS सेटिंग्स</string>
+    <string name="remove_item_cd">%1$s हटाएं</string>
+    <string name="remove_folder_cd">फ़ोल्डर हटाएं</string>
+    <string name="remove_widget_cd">%1$s हटाएं</string>
+    <string name="add_widget_short">विजेट</string>
+    <string name="add_widget_button">विजेट जोड़ें</string>
+    <string name="open_control_center_cd">नियंत्रण केंद्र खोलें</string>
+    <string name="battery_percent_cd">बैटरी %1$d%%</string>
+    <string name="active_timer_cd">सक्रिय टाइमर</string>
+    <string name="focus_active_cd">फ़ोकस सक्रिय</string>
+    <string name="focus_label">फ़ोकस</string>
+    <string name="charging_label">चार्ज हो रहा है</string>
+    <string name="quick_timer_title">त्वरित टाइमर</string>
+    <string name="dynamic_island_title">Dynamic Island</string>
+    <string name="date_battery_fmt">%1$s · %2$d%% बैटरी</string>
+    <string name="stop_timer_cd">टाइमर रोकें</string>
+    <string name="lock_screen_title">लॉक स्क्रीन</string>
+    <string name="media_playback_title">मीडिया प्लेबैक</string>
+    <string name="timer_1m_label">1 मि टाइमर</string>
+    <string name="torch_label">टॉर्च</string>
+    <string name="setup_label">सेटअप</string>
+
+    <!-- Control Center -->
+    <string name="control_center_title">नियंत्रण केंद्र</string>
+    <string name="battery_status_fmt">%1$d%% बैटरी</string>
+    <string name="battery_charging_suffix"> · चार्ज हो रहा है</string>
+    <string name="close_control_center_cd">नियंत्रण केंद्र बंद करें</string>
+    <string name="wifi_label">Wi-Fi</string>
+    <string name="bluetooth_label">ब्लूटूथ</string>
+    <string name="system_label">सिस्टम</string>
+    <string name="launcher_label">लॉन्चर</string>
+    <string name="media_playing_status">चल रहा है</string>
+    <string name="media_paused_status">रोका गया</string>
+    <string name="previous_cd">पिछला</string>
+    <string name="play_pause_cd">चलाएं या रोकें</string>
+    <string name="next_cd">अगला</string>
+    <string name="display_brightness_cd">स्क्रीन की चमक</string>
+    <string name="media_volume_cd">मीडिया वॉल्यूम</string>
+    <string name="focus_mode_cd">फ़ोकस मोड</string>
+    <string name="focus_active_state">सक्रिय</string>
+    <string name="focus_off_state">बंद</string>
+    <string name="liquid_glass_wallpapers">लिक्विड ग्लास और वॉलपेपर</string>
+    <string name="wallpapers_launcher_settings_cd">वॉलपेपर और लॉन्चर सेटिंग्स</string>
+
+    <!-- Spotlight Search -->
+    <string name="spotlight_hint">ऐप्स, गणित (24*7) या वेब खोजें</string>
+    <string name="spotlight_suggested_apps">सुझाए गए ऐप्स</string>
+    <string name="spotlight_calc_cd">कैलकुलेटर परिणाम</string>
+    <string name="spotlight_search_web_fmt">वेब पर \"%1$s\" खोजें</string>
+    <string name="spotlight_search_web_cd">वेब खोजें</string>
+
+    <!-- App Library -->
+    <string name="app_library_title">ऐप लाइब्रेरी</string>
+    <string name="app_library_search_hint">ऐप लाइब्रेरी</string>
+    <string name="search_app_library_cd">ऐप लाइब्रेरी में खोजें</string>
+    <string name="clear_search_cd">खोज साफ़ करें</string>
+    <string name="show_category_folders_cd">श्रेणी फ़ोल्डर दिखाएं</string>
+    <string name="show_alpha_list_cd">वर्णमाला सूची दिखाएं</string>
+    <string name="category_count_fmt">%1$s (%2$d)</string>
+
+    <!-- Folder & Context Menu -->
+    <string name="folder_hint">नाम बदलने के लिए शीर्षक पर टैप करें · बाहर निकालने के लिए ऐप दबाकर रखें</string>
+    <string name="edit_home_screen">होम स्क्रीन संपादित करें</string>
+    <string name="customize_app_icon">आइकन और नाम कस्टमाइज़ करें</string>
+    <string name="move_earlier">पहले ले जाएं</string>
+    <string name="move_later">बाद में ले जाएं</string>
+    <string name="move_to_dock">Dock में ले जाएं</string>
+    <string name="create_folder">नए फ़ोल्डर में ले जाएं</string>
+    <string name="add_to_folder_fmt">\"%1$s\" में जोड़ें</string>
+    <string name="move_to_page_fmt">पृष्ठ %1$d पर ले जाएं</string>
+    <string name="app_info">ऐप जानकारी</string>
+    <string name="remove_from_home">होम से हटाएं</string>
+    <string name="uninstall_app">अनइंस्टॉल करें</string>
+    <string name="move_to_home_screen">होम स्क्रीन पर ले जाएं</string>
+    <string name="remove_from_dock">Dock से हटाएं</string>
+    <string name="add_to_home_screen">होम स्क्रीन में जोड़ें</string>
+    <string name="pin_to_dock">Dock में पिन करें</string>
+    <string name="remove_folder_menu">फ़ोल्डर हटाएं</string>
+    <string name="remove_widget_menu">विजेट हटाएं</string>
+
+    <!-- Widget Gallery & Widgets -->
+    <string name="widgets_title">विजेट</string>
+    <string name="widgets_subtitle">वर्तमान होम स्क्रीन पृष्ठ में जोड़ने के लिए किसी भी विजेट पर टैप करें।</string>
+    <string name="add_widget_cd_fmt">%1$s जोड़ें</string>
+    <string name="focus_on_pill">फ़ोकस चालू</string>
+    <string name="tap_focus_pill">फ़ोकस</string>
+    <string name="wifi_connected_label">Wi-Fi कनेक्टेड</string>
+    <string name="offline_label">ऑफ़लाइन</string>
+    <string name="media_controls_title">मीडिया नियंत्रण</string>
+    <string name="media_controls_hint">चलाने, रोकने या बदलने के लिए बटन टैप करें</string>
+    <string name="memories_tag">यादें</string>
+    <string name="device_power_label">डिवाइस पावर</string>
+    <string name="storage_free_fmt">%1$.1f GB खाली</string>
+    <string name="storage_used_total_fmt">%1$.1f / %2$.0f GB उपयोग किया गया</string>
+    <string name="notes_widget_title">नोट्स</string>
+    <string name="notes_pending_fmt">%1$d शेष</string>
+    <string name="toggle_note_cd">नोट टॉगल करें</string>
+    <string name="delete_note_cd">नोट हटाएं</string>
+    <string name="notes_placeholder">त्वरित रिमाइंडर जोड़ें...</string>
+    <string name="save_reminder_cd">रिमाइंडर सहेजें</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">OS Launcher सेटिंग्स</string>
+    <string name="wallpaper_settings">वॉलपेपर और सेटिंग्स</string>
+    <string name="active_default_launcher">सक्रिय डिफ़ॉल्ट होम लॉन्चर</string>
+    <string name="set_default_launcher">डिफ़ॉल्ट होम लॉन्चर सेट करें</string>
+    <string name="active_default_launcher_sub">सिस्टम होम बटन दबाने पर यहाँ लौटता है</string>
+    <string name="set_default_launcher_sub">OS Launcher को अपना डिफ़ॉल्ट होम ऐप बनाने के लिए टैप करें</string>
+    <string name="lock_screen_face_id_title">लॉक स्क्रीन और Face ID</string>
+    <string name="lock_now_button">अभी लॉक करें</string>
+    <string name="show_lock_screen_launch">लॉन्च पर लॉक स्क्रीन दिखाएं</string>
+    <string name="show_lock_screen_launch_sub">Face ID एनीमेशन के साथ iOS लॉक स्क्रीन पर शुरू करें</string>
+    <string name="lock_screen_widgets">लॉक स्क्रीन विजेट</string>
+    <string name="lock_screen_widgets_sub">घड़ी के नीचे बैटरी, स्टोरेज, टाइमर और फ़ोकस दिखाएं</string>
+    <string name="clock_font_style">घड़ी फ़ॉन्ट शैली</string>
+    <string name="optional_passcode_label">वैकल्पिक 4-अंकीय पासकोड</string>
+    <string name="icon_packs_title">कस्टम आइकन पैक</string>
+    <string name="icon_packs_shapes_title">कस्टम आइकन पैक और आकार</string>
+    <string name="import_zip_pack">.ZIP आयात करें</string>
+    <string name="import_images_pack">चित्र आयात करें</string>
+    <string name="builtin_ios_pack">बिल्ट-इन iOS आइकन पैक</string>
+    <string name="system_android_icons">सिस्टम Android आइकन</string>
+    <string name="default_icon_set_sub">डिफ़ॉल्ट लॉन्चर आइकन सेट</string>
+    <string name="pack_zip_fmt">ZIP पैक · %1$d आइकन</string>
+    <string name="pack_images_fmt">छवि पैक · %1$d आइकन</string>
+    <string name="pack_installed_fmt">इंस्टॉल की गई थीम · %1$d आइकन</string>
+    <string name="active_pack_cd">सक्रिय पैक</string>
+    <string name="delete_pack_cd">आइकन पैक हटाएं</string>
+    <string name="global_icon_shape">वैश्विक आइकन आकार</string>
+    <string name="tap_app_customize_hint">आइकन, आकार या नाम संपादित करने के लिए ऐप पर टैप करें</string>
+    <string name="phone_storage_title">फ़ोन स्टोरेज</string>
+    <string name="storage_detail_fmt">%2$.1f GB में से %1$.1f GB उपयोग · लॉन्चर डेटा %3$.1f MB (कैश %4$.1f MB)</string>
+    <string name="clear_cache_button">कैश साफ़ करें</string>
+    <string name="free_up_space">जगह खाली करें</string>
+    <string name="wallpapers_title">वॉलपेपर</string>
+    <string name="choose_photo">फ़ोटो चुनें</string>
+    <string name="liquid_glass_material">लिक्विड ग्लास सामग्री</string>
+    <string name="icon_finish_title">आइकन फ़िनिश</string>
+    <string name="ios_icon_pack_title">iOS आइकन पैक</string>
+    <string name="ios_icon_pack_sub">Safari, App Store, मेल, फ़ोटो, संदेश आदि</string>
+    <string name="ios_app_names_title">iOS ऐप नाम</string>
+    <string name="ios_app_names_sub">Android नामों के बजाय Safari, App Store, फ़ोटो दिखाएं</string>
+    <string name="show_app_labels_title">ऐप लेबल दिखाएं</string>
+    <string name="show_app_labels_sub">होम स्क्रीन आइकन के नीचे ऐप के नाम दिखाएं</string>
+    <string name="home_grid_density">होम ग्रिड घनत्व</string>
+    <string name="icons_per_row_fmt">प्रति पंक्ति %1$d आइकन</string>
+    <string name="grid_cols_fmt">%1$dx</string>
+    <string name="edit_home_button">होम संपादित करें</string>
+    <string name="reset_home_layout">होम स्क्रीन लेआउट रीसेट करें</string>
+
+    <!-- App Customize Sheet -->
+    <string name="customize_app_title">ऐप कस्टमाइज़ करें</string>
+    <string name="shape_label_fmt">आकार: %1$s</string>
+    <string name="app_name_label">ऐप नाम</string>
+    <string name="icon_shape_label">आइकन आकार</string>
+    <string name="icon_artwork_label">आइकन कलाकृति</string>
+    <string name="default_icon_button">डिफ़ॉल्ट आइकन</string>
+    <string name="assign_builtin_ios_icon">बिल्ट-इन iOS आइकन असाइन करें</string>
+    <string name="pick_from_custom_packs">कस्टम आइकन पैक से चुनें</string>
+    <string name="pack_count_fmt">%1$s (%2$d)</string>
+
+    <!-- Lock Screen & Face ID & Notifications -->
+    <string name="swipe_up_to_unlock">अनलॉक करने के लिए ऊपर स्वाइप करें या टैप करें</string>
+    <string name="face_id_scanning">Face ID</string>
+    <string name="face_id_scanning_dots">Face ID स्कैन हो रहा है...</string>
+    <string name="face_id_unlocked">अनलॉक किया गया</string>
+    <string name="lock_screen_torch">फ़्लैशलाइट</string>
+    <string name="lock_screen_camera">कैमरा</string>
+    <string name="lock_screen_clear_notifications">साफ़ करें</string>
+    <string name="lock_screen_add_reminder">रिमाइंडर जोड़ें</string>
+    <string name="lock_screen_customize">कस्टमाइज़ करें</string>
+    <string name="customize_lock_screen_title">लॉक स्क्रीन कस्टमाइज़ करें</string>
+    <string name="wallpaper_short">वॉलपेपर</string>
+    <string name="lock_note_pill">नोट</string>
+    <string name="enter_passcode">पासकोड दर्ज करें</string>
+    <string name="os_mobile_label">OS Mobile</string>
+    <string name="padlock_locked_cd">लॉक है, Face ID के लिए टैप करें</string>
+    <string name="free_storage_short_fmt">%1$.0fG खाली</string>
+    <string name="quick_timer_cd">त्वरित टाइमर</string>
+    <string name="toggle_focus_cd">फ़ोकस टॉगल करें</string>
+    <string name="no_notifications_empty">कोई सूचना नहीं · + रिमाइंडर जोड़ें</string>
+    <string name="notif_count_one">1 सूचना</string>
+    <string name="notif_count_many_fmt">%1$d सूचनाएं</string>
+    <string name="notif_more_fmt">+%1$d और</string>
+    <string name="notification_center_title">सूचना केंद्र</string>
+    <string name="reminder_chip">रिमाइंडर</string>
+    <string name="collapse_stack_cd">स्टैक छोटा करें</string>
+    <string name="dismiss_notification_cd">सूचना खारिज करें</string>
+    <string name="system_media_active">सिस्टम मीडिया सक्रिय</string>
+    <string name="new_lock_reminder_title">नया लॉक स्क्रीन रिमाइंडर</string>
+    <string name="reminder_title_label">शीर्षक</string>
+    <string name="reminder_title_hint">जैसे: बिल्ड जांचें या वापस कॉल करें</string>
+    <string name="reminder_details_label">विवरण</string>
+    <string name="reminder_details_hint">वैकल्पिक रिमाइंडर नोट</string>
+    <string name="post_status_bar_title">Android स्टेटस बार में भी पोस्ट करें</string>
+    <string name="post_status_bar_granted_sub">वास्तविक Android सूचना पोस्ट करता है</string>
+    <string name="post_status_bar_perm_sub">सक्षम होने पर सूचना अनुमति का अनुरोध करता है</string>
+    <string name="notif_channel_name">लॉक स्क्रीन रिमाइंडर</string>
+    <string name="notif_channel_desc">OS Launcher के अंदर बनाए गए रिमाइंडर और डिवाइस अलर्ट</string>
+    <string name="notif_reminder_default_title">रिमाइंडर</string>
+    <string name="notif_reminder_default_body">होम स्क्रीन पर देखने के लिए टैप करें</string>
+    <string name="notif_app_reminders">रिमाइंडर</string>
+    <string name="notif_app_clock">घड़ी</string>
+    <string name="notif_timer_running">टाइमर चल रहा है</string>
+    <string name="notif_timer_remaining_fmt">%1$s शेष</string>
+    <string name="notif_time_now">अभी</string>
+    <string name="notif_app_focus">फ़ोकस</string>
+    <string name="notif_focus_on">फ़ोकस मोड चालू</string>
+    <string name="notif_focus_body">होम और लॉक स्क्रीन पर न्यूनतम दृश्य संकेत सक्रिय हैं।</string>
+    <string name="notif_active_label">सक्रिय</string>
+    <string name="notif_app_battery">बैटरी</string>
+    <string name="notif_charging_fmt">चार्ज हो रहा है · %1$d%%</string>
+    <string name="notif_battery_full">बैटरी पूरी तरह चार्ज है।</string>
+    <string name="notif_battery_connected">डिवाइस पावर से जुड़ा है।</string>
+    <string name="notif_low_battery_fmt">कम बैटरी · %1$d%%</string>
+    <string name="notif_low_battery_body">फ़ोकस चालू करें या चार्जर कनेक्ट करें।</string>
+    <string name="notif_quick_note_title">त्वरित नोट</string>
+    <string name="notif_today_label">आज</string>
+    <string name="notif_system_label">सिस्टम</string>
+    <string name="notif_storage_avail_fmt">%1$.1f GB उपलब्ध</string>
+    <string name="notif_storage_used_fmt">%2$.1f GB में से %1$.1f GB उपयोग · स्टोरेज देखने के लिए टैप करें</string>
+    <string name="notif_setup_label">सेटअप</string>
+    <string name="notif_default_launcher_title">डिफ़ॉल्ट होम ऐप के रूप में सेट करें</string>
+    <string name="notif_default_launcher_body">अनलॉक करें और टैप करें ताकि होम दबाने पर OS Launcher अपने आप खुले।</string>
+
+    <!-- ViewModel Toasts & Pack Names -->
+    <string name="toast_unable_open_app">ऐप खोलने में असमर्थ</string>
+    <string name="toast_importing_pack">आइकन पैक आयात हो रहा है...</string>
+    <string name="toast_imported_pack_fmt">\"%1$s\" (%2$d आइकन) आयात किया गया</string>
+    <string name="toast_no_png_in_zip">ZIP में कोई PNG/WEBP आइकन नहीं मिला</string>
+    <string name="toast_added_images_fmt">%2$s में %1$d आइकन जोड़े गए</string>
+    <string name="toast_unable_import_images">चयनित चित्र आयात करने में असमर्थ</string>
+    <string name="toast_applied_pack_fmt">\"%1$s\" लागू किया गया</string>
+    <string name="toast_using_default_icons">डिफ़ॉल्ट / iOS आइकन उपयोग हो रहे हैं</string>
+    <string name="toast_removed_pack_fmt">\"%1$s\" हटाया गया</string>
+    <string name="toast_custom_icon_applied">कस्टम आइकन लागू किया गया</string>
+    <string name="toast_could_not_load_image">चयनित छवि लोड नहीं हो सकी</string>
+    <string name="toast_restored_default_icon">डिफ़ॉल्ट आइकन और नाम बहाल किया गया</string>
+    <string name="toast_cleared_cache_fmt">%1$.1f MB कैश साफ़ किया गया</string>
+    <string name="toast_cache_clean">लॉन्चर कैश पहले से ही साफ़ है</string>
+    <string name="toast_added_home">होम स्क्रीन में जोड़ा गया</string>
+    <string name="toast_already_on_page">पहले से ही इस पृष्ठ पर है</string>
+    <string name="toast_already_in_dock">पहले से ही Dock में है</string>
+    <string name="toast_home_reset">होम स्क्रीन लेआउट रीसेट किया गया</string>
+    <string name="toast_flashlight_unavailable">इस डिवाइस पर फ़्लैशलाइट उपलब्ध नहीं है</string>
+    <string name="toast_timer_finished">टाइमर समाप्त</string>
+    <string name="toast_camera_unavailable">इस डिवाइस पर कैमरा ऐप उपलब्ध नहीं है</string>
+    <string name="toast_reminder_added">लॉक स्क्रीन में रिमाइंडर जोड़ा गया</string>
+    <string name="custom_pack_default_name_fmt">कस्टम पैक %1$d</string>
+    <string name="imported_icon_pack_fallback">आयातित आइकन पैक</string>
+
+    <!-- VIP Lifetime One-Time Purchase -->
+    <string name="vip_badge">VIP</string>
+    <string name="vip_lifetime_badge">आजीवन VIP</string>
+    <string name="vip_card_title">OS Launcher VIP</string>
+    <string name="vip_card_subtitle_locked">कस्टम आइकन पैक, लक्ज़री ग्लास, आकार और लॉक स्क्रीन स्टूडियो अनलॉक करें</string>
+    <string name="vip_card_subtitle_unlocked">आजीवन VIP सक्रिय · सभी प्रो पैक, ग्लास स्टाइल और आकार अनलॉक हैं</string>
+    <string name="vip_upgrade_button">अपग्रेड</string>
+    <string name="vip_manage_button">सक्रिय</string>
+    <string name="vip_sheet_title">OS Launcher VIP</string>
+    <string name="vip_sheet_subtitle">एक बार भुगतान करें और सभी प्रो कस्टमाइज़ेशन सुविधाएं हमेशा के लिए अनलॉक करें। कोई सब्सक्रिप्शन नहीं।</string>
+    <string name="vip_one_time_pill">एकमुश्त खरीदारी</string>
+    <string name="vip_unlocked_banner_title">आजीवन VIP अनलॉक हो गया</string>
+    <string name="vip_unlocked_banner_desc">धन्यवाद! सभी कस्टम आइकन पैक, ग्लास फ़िनिश, आकार और लॉक स्क्रीन शैलियाँ सक्रिय हैं।</string>
+    <string name="vip_perk_icon_packs_title">कस्टम आइकन पैक (.ZIP और फ़ोटो)</string>
+    <string name="vip_perk_icon_packs_desc">ZIP आइकन पैक, फ़ोटो सेट और इंस्टॉल किए गए Play आइकन थीम आयात करें</string>
+    <string name="vip_perk_glass_wallpapers_title">लक्ज़री लिक्विड ग्लास और वॉलपेपर</string>
+    <string name="vip_perk_glass_wallpapers_desc">लिक्विड डार्क, फ़्रॉस्ट, ग्लास आइकन और कस्टम फ़ोटो वॉलपेपर अनलॉक करें</string>
+    <string name="vip_perk_shapes_artwork_title">प्रो आकार और कस्टम ऐप आर्ट</string>
+    <string name="vip_perk_shapes_artwork_desc">रत्न, बूंद और पत्ता आकार तथा प्रत्येक ऐप के लिए कस्टम कलाकृति अनलॉक करें</string>
+    <string name="vip_perk_lock_screen_title">लॉक स्क्रीन प्रो स्टूडियो और पासकोड</string>
+    <string name="vip_perk_lock_screen_desc">एडिटोरियल व लिक्विड ग्लास घड़ी अंक, कस्टम रंग और 4-अंकीय पासकोड लॉक</string>
+    <string name="vip_buy_button_fmt">आजीवन VIP खरीदें · %1$s</string>
+    <string name="vip_buy_button_generic">आजीवन VIP खरीदें</string>
+    <string name="vip_restore_button">खरीदारी पुनर्स्थापित करें</string>
+    <string name="vip_retry_store_button">स्टोर कनेक्शन पुनः प्रयास करें</string>
+    <string name="vip_store_loading">Google Play Store से कनेक्ट हो रहा है...</string>
+    <string name="vip_billing_unavailable">इस डिवाइस पर Google Play बिलिंग उपलब्ध नहीं है। VIP खरीदने या पुनर्स्थापित करने के लिए Google Play से इंस्टॉल करें।</string>
+    <string name="vip_product_not_configured">एकमुश्त उत्पाद \"os_launcher_vip_lifetime\" Play Console सक्रियण की प्रतीक्षा कर रहा है।</string>
+    <string name="vip_billing_error">Play Store अनुरोध पूरा करने में असमर्थ। कृपया पुनः प्रयास करें।</string>
+    <string name="vip_billing_connecting">Google Play से कनेक्ट हो रहा है...</string>
+    <string name="vip_purchase_cancelled">खरीदारी रद्द कर दी गई</string>
+    <string name="vip_purchase_pending">खरीदारी Google Play में स्वीकृति के लिए लंबित है</string>
+    <string name="vip_unlocked_toast">आजीवन VIP अनलॉक हो गया!</string>
+    <string name="vip_no_purchases_found">इस Google खाते पर पिछली कोई VIP खरीदारी नहीं मिली</string>
+    <string name="vip_required_toast">इस सुविधा के लिए आजीवन VIP आवश्यक है</string>
+</resources>

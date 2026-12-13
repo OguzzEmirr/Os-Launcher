@@ -1,0 +1,410 @@
+<resources>
+    <string name="app_name">OS Launcher</string>
+
+    <!-- Common -->
+    <string name="search_placeholder">検索</string>
+    <string name="done_button">完了</string>
+    <string name="cancel_button">キャンセル</string>
+    <string name="save_button">保存</string>
+    <string name="off_button">オフ</string>
+    <string name="add_button">追加</string>
+    <string name="open_button">開く</string>
+    <string name="clear_button">消去</string>
+    <string name="default_button">デフォルト</string>
+    <string name="reset_all_button">すべてリセット</string>
+    <string name="delete_button">削除</string>
+
+    <!-- Categories -->
+    <string name="cat_social">SNS</string>
+    <string name="cat_productivity">仕事効率化・ファイナンス</string>
+    <string name="cat_entertainment">エンターテインメント</string>
+    <string name="cat_creativity">クリエイティブ</string>
+    <string name="cat_utilities">ユーティリティ</string>
+    <string name="cat_games">ゲーム</string>
+    <string name="cat_information">情報と読書</string>
+    <string name="cat_shopping">ショッピング・フード</string>
+    <string name="cat_other">その他</string>
+
+    <!-- Glass Styles & Icon Finishes & Shapes -->
+    <string name="glass_clear_name">リキッドクリア</string>
+    <string name="glass_clear_short">クリア</string>
+    <string name="glass_clear_sub">明るい光沢エッジを備えた透明なクリスタルガラス</string>
+    <string name="glass_dark_name">リキッドダーク</string>
+    <string name="glass_dark_short">ダーク</string>
+    <string name="glass_dark_sub">高コントラストな深みのあるスモークガラス</string>
+    <string name="glass_light_name">リキッドフロスト</string>
+    <string name="glass_light_short">フロスト</string>
+    <string name="glass_light_sub">明るく磨りガラス調のパールガラス</string>
+
+    <string name="icon_finish_vivid">ビビッド iOS</string>
+    <string name="icon_finish_liquid">リキッドガラス</string>
+
+    <string name="shape_squircle">スクワークル</string>
+    <string name="shape_circle">円形</string>
+    <string name="shape_rounded">角丸</string>
+    <string name="shape_gem">ジェム</string>
+    <string name="shape_teardrop">ティアドロップ</string>
+    <string name="shape_leaf">リーフ</string>
+    <string name="shape_global_fmt">グローバル (%1$s)</string>
+
+    <!-- Widgets -->
+    <string name="widget_weather_name">時計とステータス</string>
+    <string name="widget_weather_desc">現在時刻、日付、バッテリー、集中モードを表示</string>
+    <string name="widget_media_name">再生中</string>
+    <string name="widget_media_desc">ホーム画面からシステム音楽再生を操作</string>
+    <string name="widget_calendar_name">カレンダー</string>
+    <string name="widget_calendar_desc">今日の曜日、日付、月間カレンダー</string>
+    <string name="widget_battery_name">バッテリー</string>
+    <string name="widget_battery_desc">バッテリー残量リングと充電状態を表示</string>
+    <string name="widget_storage_name">デバイスストレージ</string>
+    <string name="widget_storage_desc">内蔵ストレージ容量と空き容量</string>
+    <string name="widget_photos_name">写真シャッフル</string>
+    <string name="widget_photos_desc">ホーム画面の厳選アートワークギャラリーカード</string>
+    <string name="widget_notes_name">クイックメモ</string>
+    <string name="widget_notes_desc">ホーム画面で直接使えるチェックリスト</string>
+
+    <!-- Wallpapers -->
+    <string name="wallpaper_aurora">シルクウェーブ</string>
+    <string name="wallpaper_sunset">ゴールデンデューン</string>
+    <string name="wallpaper_emerald">アルパインオーロラ</string>
+    <string name="wallpaper_titanium">スペースチタニウム</string>
+    <string name="wallpaper_custom">カスタム</string>
+    <string name="home_wallpaper_cd">ホーム画面の壁紙</string>
+    <string name="lock_wallpaper_cd">ロック画面の壁紙</string>
+
+    <!-- Lock Clock & Notifications Modes -->
+    <string name="clock_style_classic">クラシック</string>
+    <string name="clock_style_editorial">エディトリアル</string>
+    <string name="clock_style_rounded">ラウンド</string>
+    <string name="clock_style_liquid">リキッドガラス</string>
+    <string name="clock_tint_crystal">クリスタル</string>
+    <string name="clock_tint_sky">スカイ</string>
+    <string name="clock_tint_gold">ゴールド</string>
+    <string name="clock_tint_aurora">オーロラ</string>
+    <string name="clock_tint_rose">ローズ</string>
+    <string name="notif_mode_stack">スタック</string>
+    <string name="notif_mode_list">リスト</string>
+    <string name="notif_mode_count">件数</string>
+
+    <!-- Built-in iOS Icons -->
+    <string name="ios_icon_safari">Safari</string>
+    <string name="ios_icon_app_store">App Store</string>
+    <string name="ios_icon_phone">電話</string>
+    <string name="ios_icon_messages">メッセージ</string>
+    <string name="ios_icon_contacts">連絡先</string>
+    <string name="ios_icon_camera">カメラ</string>
+    <string name="ios_icon_photos">写真</string>
+    <string name="ios_icon_mail">メール</string>
+    <string name="ios_icon_maps">マップ</string>
+    <string name="ios_icon_calendar">カレンダー</string>
+    <string name="ios_icon_clock">時計</string>
+    <string name="ios_icon_notes">メモ</string>
+    <string name="ios_icon_files">ファイル</string>
+    <string name="ios_icon_calculator">計算機</string>
+    <string name="ios_icon_settings">設定</string>
+    <string name="ios_icon_music">ミュージック</string>
+    <string name="ios_icon_voice_memos">ボイスメモ</string>
+    <string name="ios_icon_tv">TV</string>
+    <string name="ios_icon_weather">天気</string>
+    <string name="ios_icon_health">ヘルスケア</string>
+    <string name="ios_icon_translate">翻訳</string>
+    <string name="ios_icon_native">標準</string>
+
+    <!-- Default Layout & Notes -->
+    <string name="default_quick_note_1">アイコンを長押しして名前・形・アイコンを変更</string>
+    <string name="default_quick_note_2">下にスワイプしてSpotlight検索と計算機を開く</string>
+    <string name="default_quick_note_3">右にスワイプしてAppライブラリを表示</string>
+    <string name="default_folder_utilities">ユーティリティ</string>
+    <string name="default_folder_title">フォルダ</string>
+
+    <!-- Home Screen, Dock & Island -->
+    <string name="spotlight_search_cd">Spotlight検索</string>
+    <string name="app_library_page_cd">Appライブラリページ</string>
+    <string name="dock_empty_hint">アプリを長押ししてDockに追加</string>
+    <string name="os_settings_label">OS設定</string>
+    <string name="remove_item_cd">%1$sを削除</string>
+    <string name="remove_folder_cd">フォルダを削除</string>
+    <string name="remove_widget_cd">%1$sを削除</string>
+    <string name="add_widget_short">ウィジェット</string>
+    <string name="add_widget_button">ウィジェット追加</string>
+    <string name="open_control_center_cd">コントロールセンターを開く</string>
+    <string name="battery_percent_cd">バッテリー %1$d%%</string>
+    <string name="active_timer_cd">動作中のタイマー</string>
+    <string name="focus_active_cd">集中モードオン</string>
+    <string name="focus_label">集中</string>
+    <string name="charging_label">充電中</string>
+    <string name="quick_timer_title">クイックタイマー</string>
+    <string name="dynamic_island_title">Dynamic Island</string>
+    <string name="date_battery_fmt">%1$s · バッテリー %2$d%%</string>
+    <string name="stop_timer_cd">タイマー停止</string>
+    <string name="lock_screen_title">ロック画面</string>
+    <string name="media_playback_title">メディア再生</string>
+    <string name="timer_1m_label">1分タイマー</string>
+    <string name="torch_label">ライト</string>
+    <string name="setup_label">設定</string>
+
+    <!-- Control Center -->
+    <string name="control_center_title">コントロールセンター</string>
+    <string name="battery_status_fmt">バッテリー %1$d%%</string>
+    <string name="battery_charging_suffix"> · 充電中</string>
+    <string name="close_control_center_cd">コントロールセンターを閉じる</string>
+    <string name="wifi_label">Wi-Fi</string>
+    <string name="bluetooth_label">Bluetooth</string>
+    <string name="system_label">システム</string>
+    <string name="launcher_label">ランチャー</string>
+    <string name="media_playing_status">再生中</string>
+    <string name="media_paused_status">一時停止中</string>
+    <string name="previous_cd">前へ</string>
+    <string name="play_pause_cd">再生または一時停止</string>
+    <string name="next_cd">次へ</string>
+    <string name="display_brightness_cd">画面の明るさ</string>
+    <string name="media_volume_cd">メディア音量</string>
+    <string name="focus_mode_cd">集中モード</string>
+    <string name="focus_active_state">オン</string>
+    <string name="focus_off_state">オフ</string>
+    <string name="liquid_glass_wallpapers">リキッドガラスと壁紙</string>
+    <string name="wallpapers_launcher_settings_cd">壁紙とランチャー設定</string>
+
+    <!-- Spotlight Search -->
+    <string name="spotlight_hint">アプリ、計算 (24*7)、ウェブを検索</string>
+    <string name="spotlight_suggested_apps">おすすめのアプリ</string>
+    <string name="spotlight_calc_cd">計算結果</string>
+    <string name="spotlight_search_web_fmt">\"%1$s\" をウェブで検索</string>
+    <string name="spotlight_search_web_cd">ウェブ検索</string>
+
+    <!-- App Library -->
+    <string name="app_library_title">Appライブラリ</string>
+    <string name="app_library_search_hint">Appライブラリ</string>
+    <string name="search_app_library_cd">Appライブラリを検索</string>
+    <string name="clear_search_cd">検索を消去</string>
+    <string name="show_category_folders_cd">カテゴリフォルダを表示</string>
+    <string name="show_alpha_list_cd">アルファベット順リストを表示</string>
+    <string name="category_count_fmt">%1$s (%2$d)</string>
+
+    <!-- Folder & Context Menu -->
+    <string name="folder_hint">タイトルをタップして名前変更 · 長押しで外へ移動</string>
+    <string name="edit_home_screen">ホーム画面を編集</string>
+    <string name="customize_app_icon">アイコンと名前をカスタマイズ</string>
+    <string name="move_earlier">前に移動</string>
+    <string name="move_later">後ろに移動</string>
+    <string name="move_to_dock">Dockに移動</string>
+    <string name="create_folder">新しいフォルダへ移動</string>
+    <string name="add_to_folder_fmt">\"%1$s\" に追加</string>
+    <string name="move_to_page_fmt">ページ %1$d に移動</string>
+    <string name="app_info">アプリ情報</string>
+    <string name="remove_from_home">ホーム画面から取り除く</string>
+    <string name="uninstall_app">アンインストール</string>
+    <string name="move_to_home_screen">ホーム画面に移動</string>
+    <string name="remove_from_dock">Dockから削除</string>
+    <string name="add_to_home_screen">ホーム画面に追加</string>
+    <string name="pin_to_dock">Dockに固定</string>
+    <string name="remove_folder_menu">フォルダを削除</string>
+    <string name="remove_widget_menu">ウィジェットを削除</string>
+
+    <!-- Widget Gallery & Widgets -->
+    <string name="widgets_title">ウィジェット</string>
+    <string name="widgets_subtitle">ウィジェットをタップして現在のホーム画面ページに追加します。</string>
+    <string name="add_widget_cd_fmt">%1$sを追加</string>
+    <string name="focus_on_pill">集中オン</string>
+    <string name="tap_focus_pill">集中モード</string>
+    <string name="wifi_connected_label">Wi-Fi 接続済み</string>
+    <string name="offline_label">オフライン</string>
+    <string name="media_controls_title">メディア操作</string>
+    <string name="media_controls_hint">ボタンをタップして再生・停止・スキップ</string>
+    <string name="memories_tag">メモリー</string>
+    <string name="device_power_label">デバイス電源</string>
+    <string name="storage_free_fmt">%1$.1f GB 空き</string>
+    <string name="storage_used_total_fmt">%1$.1f / %2$.0f GB 使用中</string>
+    <string name="notes_widget_title">メモ</string>
+    <string name="notes_pending_fmt">残り %1$d 件</string>
+    <string name="toggle_note_cd">メモを切り替え</string>
+    <string name="delete_note_cd">メモを削除</string>
+    <string name="notes_placeholder">クイックリマインダーを追加...</string>
+    <string name="save_reminder_cd">リマインダーを保存</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">OS Launcher 設定</string>
+    <string name="wallpaper_settings">壁紙と設定</string>
+    <string name="active_default_launcher">デフォルトのホームアプリに設定済み</string>
+    <string name="set_default_launcher">デフォルトのホームアプリに設定</string>
+    <string name="active_default_launcher_sub">システムのホームボタンでここに移動します</string>
+    <string name="set_default_launcher_sub">タップしてOS Launcherをホームアプリに設定</string>
+    <string name="lock_screen_face_id_title">ロック画面とFace ID</string>
+    <string name="lock_now_button">今すぐロック</string>
+    <string name="show_lock_screen_launch">起動時にロック画面を表示</string>
+    <string name="show_lock_screen_launch_sub">Face IDアニメーション付きのiOSロック画面で起動</string>
+    <string name="lock_screen_widgets">ロック画面ウィジェット</string>
+    <string name="lock_screen_widgets_sub">時計の下にバッテリー・ストレージ・タイマー・集中を表示</string>
+    <string name="clock_font_style">時計フォントスタイル</string>
+    <string name="optional_passcode_label">任意の4桁パスコード</string>
+    <string name="icon_packs_title">カスタムアイコンパック</string>
+    <string name="icon_packs_shapes_title">カスタムアイコンパックと形状</string>
+    <string name="import_zip_pack">.ZIP をインポート</string>
+    <string name="import_images_pack">画像をインポート</string>
+    <string name="builtin_ios_pack">内蔵iOSアイコンパック</string>
+    <string name="system_android_icons">Android標準アイコン</string>
+    <string name="default_icon_set_sub">デフォルトのランチャーアイコンセット</string>
+    <string name="pack_zip_fmt">ZIPパック · %1$d アイコン</string>
+    <string name="pack_images_fmt">画像パック · %1$d アイコン</string>
+    <string name="pack_installed_fmt">インストール済みテーマ · %1$d アイコン</string>
+    <string name="active_pack_cd">使用中のパック</string>
+    <string name="delete_pack_cd">アイコンパックを削除</string>
+    <string name="global_icon_shape">全体のアイコン形状</string>
+    <string name="tap_app_customize_hint">アプリをタップしてアイコン・形・名前を編集</string>
+    <string name="phone_storage_title">本体ストレージ</string>
+    <string name="storage_detail_fmt">%2$.1f GB 中 %1$.1f GB 使用 · ランチャーデータ %3$.1f MB (キャッシュ %4$.1f MB)</string>
+    <string name="clear_cache_button">キャッシュを削除</string>
+    <string name="free_up_space">空き容量を増やす</string>
+    <string name="wallpapers_title">壁紙</string>
+    <string name="choose_photo">写真を選択</string>
+    <string name="liquid_glass_material">リキッドガラス質感</string>
+    <string name="icon_finish_title">アイコンの質感</string>
+    <string name="ios_icon_pack_title">iOSアイコンパック</string>
+    <string name="ios_icon_pack_sub">Safari、App Store、メール、写真、メッセージなど</string>
+    <string name="ios_app_names_title">iOSアプリ名</string>
+    <string name="ios_app_names_sub">Android名の代わりにSafari、App Store、写真などを表示</string>
+    <string name="show_app_labels_title">アプリ名を表示</string>
+    <string name="show_app_labels_sub">ホーム画面アイコンの下にアプリ名を表示</string>
+    <string name="home_grid_density">ホームグリッド密度</string>
+    <string name="icons_per_row_fmt">1行あたり %1$d 個</string>
+    <string name="grid_cols_fmt">%1$d列</string>
+    <string name="edit_home_button">ホームを編集</string>
+    <string name="reset_home_layout">ホーム画面レイアウトをリセット</string>
+
+    <!-- App Customize Sheet -->
+    <string name="customize_app_title">アプリをカスタマイズ</string>
+    <string name="shape_label_fmt">形状: %1$s</string>
+    <string name="app_name_label">アプリ名</string>
+    <string name="icon_shape_label">アイコンの形状</string>
+    <string name="icon_artwork_label">アイコン画像</string>
+    <string name="default_icon_button">デフォルトアイコン</string>
+    <string name="assign_builtin_ios_icon">内蔵iOSアイコンを割り当て</string>
+    <string name="pick_from_custom_packs">カスタムパックから選択</string>
+    <string name="pack_count_fmt">%1$s (%2$d)</string>
+
+    <!-- Lock Screen & Face ID & Notifications -->
+    <string name="swipe_up_to_unlock">上にスワイプまたはタップでロック解除</string>
+    <string name="face_id_scanning">Face ID</string>
+    <string name="face_id_scanning_dots">Face ID スキャン中...</string>
+    <string name="face_id_unlocked">ロック解除済み</string>
+    <string name="lock_screen_torch">フラッシュライト</string>
+    <string name="lock_screen_camera">カメラ</string>
+    <string name="lock_screen_clear_notifications">消去</string>
+    <string name="lock_screen_add_reminder">リマインダー追加</string>
+    <string name="lock_screen_customize">カスタマイズ</string>
+    <string name="customize_lock_screen_title">ロック画面をカスタマイズ</string>
+    <string name="wallpaper_short">壁紙</string>
+    <string name="lock_note_pill">メモ</string>
+    <string name="enter_passcode">パスコードを入力</string>
+    <string name="os_mobile_label">OS Mobile</string>
+    <string name="padlock_locked_cd">ロック中、タップしてFace ID</string>
+    <string name="free_storage_short_fmt">%1$.0fG 空き</string>
+    <string name="quick_timer_cd">クイックタイマー</string>
+    <string name="toggle_focus_cd">集中モード切り替え</string>
+    <string name="no_notifications_empty">通知はありません · + リマインダー追加</string>
+    <string name="notif_count_one">1件の通知</string>
+    <string name="notif_count_many_fmt">%1$d件の通知</string>
+    <string name="notif_more_fmt">他 %1$d 件</string>
+    <string name="notification_center_title">通知センター</string>
+    <string name="reminder_chip">リマインダー</string>
+    <string name="collapse_stack_cd">スタックを閉じる</string>
+    <string name="dismiss_notification_cd">通知を消去</string>
+    <string name="system_media_active">システムメディア再生中</string>
+    <string name="new_lock_reminder_title">新しいロック画面リマインダー</string>
+    <string name="reminder_title_label">タイトル</string>
+    <string name="reminder_title_hint">例: ビルド確認や折り返し電話</string>
+    <string name="reminder_details_label">詳細</string>
+    <string name="reminder_details_hint">任意のリマインダーメモ</string>
+    <string name="post_status_bar_title">Androidステータスバーにも表示</string>
+    <string name="post_status_bar_granted_sub">実際のAndroid通知を送信します</string>
+    <string name="post_status_bar_perm_sub">有効にすると通知権限をリクエストします</string>
+    <string name="notif_channel_name">ロック画面リマインダー</string>
+    <string name="notif_channel_desc">OS Launcher内で作成されたリマインダーとデバイス通知</string>
+    <string name="notif_reminder_default_title">リマインダー</string>
+    <string name="notif_reminder_default_body">タップしてホーム画面で表示</string>
+    <string name="notif_app_reminders">リマインダー</string>
+    <string name="notif_app_clock">時計</string>
+    <string name="notif_timer_running">タイマー実行中</string>
+    <string name="notif_timer_remaining_fmt">残り %1$s</string>
+    <string name="notif_time_now">今</string>
+    <string name="notif_app_focus">集中モード</string>
+    <string name="notif_focus_on">集中モードオン</string>
+    <string name="notif_focus_body">ホーム画面とロック画面で控えめな表示が有効です。</string>
+    <string name="notif_active_label">オン</string>
+    <string name="notif_app_battery">バッテリー</string>
+    <string name="notif_charging_fmt">充電中 · %1$d%%</string>
+    <string name="notif_battery_full">バッテリーはフル充電されました。</string>
+    <string name="notif_battery_connected">デバイスが電源に接続されています。</string>
+    <string name="notif_low_battery_fmt">バッテリー低下 · %1$d%%</string>
+    <string name="notif_low_battery_body">集中モードを有効にするか充電器を接続してください。</string>
+    <string name="notif_quick_note_title">クイックメモ</string>
+    <string name="notif_today_label">今日</string>
+    <string name="notif_system_label">システム</string>
+    <string name="notif_storage_avail_fmt">%1$.1f GB 利用可能</string>
+    <string name="notif_storage_used_fmt">%2$.1f GB 中 %1$.1f GB 使用 · タップしてストレージを確認</string>
+    <string name="notif_setup_label">設定</string>
+    <string name="notif_default_launcher_title">デフォルトのホームアプリに設定</string>
+    <string name="notif_default_launcher_body">ロック解除してタップするとホームボタンでOS Launcherが開きます。</string>
+
+    <!-- ViewModel Toasts & Pack Names -->
+    <string name="toast_unable_open_app">アプリを開けません</string>
+    <string name="toast_importing_pack">アイコンパックをインポート中...</string>
+    <string name="toast_imported_pack_fmt">\"%1$s\" (%2$d個のアイコン) をインポートしました</string>
+    <string name="toast_no_png_in_zip">ZIP内にPNG/WEBPアイコンが見つかりません</string>
+    <string name="toast_added_images_fmt">%2$s に %1$d個のアイコンを追加しました</string>
+    <string name="toast_unable_import_images">選択した画像をインポートできません</string>
+    <string name="toast_applied_pack_fmt">\"%1$s\" を適用しました</string>
+    <string name="toast_using_default_icons">デフォルト / iOS アイコンを使用中</string>
+    <string name="toast_removed_pack_fmt">\"%1$s\" を削除しました</string>
+    <string name="toast_custom_icon_applied">カスタムアイコンを適用しました</string>
+    <string name="toast_could_not_load_image">選択した画像を読み込めませんでした</string>
+    <string name="toast_restored_default_icon">デフォルトのアイコンと名前に戻しました</string>
+    <string name="toast_cleared_cache_fmt">%1$.1f MB のキャッシュを削除しました</string>
+    <string name="toast_cache_clean">ランチャーのキャッシュはすでに空です</string>
+    <string name="toast_added_home">ホーム画面に追加しました</string>
+    <string name="toast_already_on_page">このページにすでにあります</string>
+    <string name="toast_already_in_dock">Dockにすでにあります</string>
+    <string name="toast_home_reset">ホーム画面レイアウトをリセットしました</string>
+    <string name="toast_flashlight_unavailable">この端末ではフラッシュライトを利用できません</string>
+    <string name="toast_timer_finished">タイマー終了</string>
+    <string name="toast_camera_unavailable">この端末ではカメラアプリを利用できません</string>
+    <string name="toast_reminder_added">ロック画面にリマインダーを追加しました</string>
+    <string name="custom_pack_default_name_fmt">カスタムパック %1$d</string>
+    <string name="imported_icon_pack_fallback">インポートしたアイコンパック</string>
+
+    <!-- VIP Lifetime One-Time Purchase -->
+    <string name="vip_badge">VIP</string>
+    <string name="vip_lifetime_badge">VIP 永久版</string>
+    <string name="vip_card_title">OS Launcher VIP</string>
+    <string name="vip_card_subtitle_locked">カスタムアイコンパック、高級ガラス、形状、ロック画面スタジオを解放</string>
+    <string name="vip_card_subtitle_unlocked">VIP 永久版有効 · すべてのProパック、ガラス質感、形状が解放済み</string>
+    <string name="vip_upgrade_button">アップグレード</string>
+    <string name="vip_manage_button">有効</string>
+    <string name="vip_sheet_title">OS Launcher VIP</string>
+    <string name="vip_sheet_subtitle">1回限りの購入で、すべてのProカスタマイズ機能を永久に解放。サブスクなし。</string>
+    <string name="vip_one_time_pill">1回限りの購入</string>
+    <string name="vip_unlocked_banner_title">VIP 永久版が解放されました</string>
+    <string name="vip_unlocked_banner_desc">ありがとうございます！すべてのカスタムパック、ガラス仕上げ、形状、ロック画面スタイルが有効です。</string>
+    <string name="vip_perk_icon_packs_title">カスタムアイコンパック (.ZIP と写真)</string>
+    <string name="vip_perk_icon_packs_desc">ZIPアイコンパック、写真セット、Playアイコンパックをインポート</string>
+    <string name="vip_perk_glass_wallpapers_title">高級リキッドガラス＆壁紙</string>
+    <string name="vip_perk_glass_wallpapers_desc">リキッドダーク、フロスト、ガラスアイコン、カスタム写真壁紙を解放</string>
+    <string name="vip_perk_shapes_artwork_title">Pro形状＆カスタムアプリアート</string>
+    <string name="vip_perk_shapes_artwork_desc">ジェム・ティアドロップ・リーフ形状とアプリごとのカスタム画像</string>
+    <string name="vip_perk_lock_screen_title">ロック画面Proスタジオ＆パスコード</string>
+    <string name="vip_perk_lock_screen_desc">エディトリアル＆リキッドガラス時計、カスタム色、4桁パスコードロック</string>
+    <string name="vip_buy_button_fmt">VIP 永久版を購入 · %1$s</string>
+    <string name="vip_buy_button_generic">VIP 永久版を購入</string>
+    <string name="vip_restore_button">購入を復元</string>
+    <string name="vip_retry_store_button">ストア接続を再試行</string>
+    <string name="vip_store_loading">Google Playストアに接続中...</string>
+    <string name="vip_billing_unavailable">この端末ではGoogle Play請求を利用できません。購入または復元にはGoogle Playからインストールしてください。</string>
+    <string name="vip_product_not_configured">1回限り商品 \"os_launcher_vip_lifetime\" はPlay Consoleでの有効化待ちです。</string>
+    <string name="vip_billing_error">Playストアのリクエストを完了できませんでした。再試行してください。</string>
+    <string name="vip_billing_connecting">Google Playに接続中...</string>
+    <string name="vip_purchase_cancelled">購入がキャンセルされました</string>
+    <string name="vip_purchase_pending">Google Playでの承認待ちです</string>
+    <string name="vip_unlocked_toast">VIP 永久版が解放されました！</string>
+    <string name="vip_no_purchases_found">このGoogleアカウントで過去のVIP購入は見つかりませんでした</string>
+    <string name="vip_required_toast">この機能にはVIP永久版が必要です</string>
+</resources>

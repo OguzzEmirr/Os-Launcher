@@ -1,0 +1,410 @@
+<resources>
+    <string name="app_name">OS Launcher</string>
+
+    <!-- Common -->
+    <string name="search_placeholder">Ara</string>
+    <string name="done_button">Bitti</string>
+    <string name="cancel_button">İptal</string>
+    <string name="save_button">Kaydet</string>
+    <string name="off_button">Kapalı</string>
+    <string name="add_button">Ekle</string>
+    <string name="open_button">Aç</string>
+    <string name="clear_button">Temizle</string>
+    <string name="default_button">Varsayılan</string>
+    <string name="reset_all_button">Tümünü Sıfırla</string>
+    <string name="delete_button">Sil</string>
+
+    <!-- Categories -->
+    <string name="cat_social">Sosyal</string>
+    <string name="cat_productivity">Üretkenlik ve Finans</string>
+    <string name="cat_entertainment">Eğlence</string>
+    <string name="cat_creativity">Yaratıcılık</string>
+    <string name="cat_utilities">Araçlar</string>
+    <string name="cat_games">Oyunlar</string>
+    <string name="cat_information">Bilgi ve Okuma</string>
+    <string name="cat_shopping">Alışveriş ve Yemek</string>
+    <string name="cat_other">Diğer</string>
+
+    <!-- Glass Styles & Icon Finishes & Shapes -->
+    <string name="glass_clear_name">Sıvı Şeffaf</string>
+    <string name="glass_clear_short">Şeffaf</string>
+    <string name="glass_clear_sub">Parlak kenarlı yarı saydam kristal cam</string>
+    <string name="glass_dark_name">Sıvı Koyu</string>
+    <string name="glass_dark_short">Koyu</string>
+    <string name="glass_dark_sub">Yüksek kontrast için derin füme cam</string>
+    <string name="glass_light_name">Sıvı Buzlu</string>
+    <string name="glass_light_short">Buzlu</string>
+    <string name="glass_light_sub">Parlak buzlu inci cam</string>
+
+    <string name="icon_finish_vivid">Canlı iOS</string>
+    <string name="icon_finish_liquid">Sıvı Cam</string>
+
+    <string name="shape_squircle">Yumuşak Kare</string>
+    <string name="shape_circle">Daire</string>
+    <string name="shape_rounded">Yuvarlak</string>
+    <string name="shape_gem">Mücevher</string>
+    <string name="shape_teardrop">Damla</string>
+    <string name="shape_leaf">Yaprak</string>
+    <string name="shape_global_fmt">Genel (%1$s)</string>
+
+    <!-- Widgets -->
+    <string name="widget_weather_name">Cupertino Saat ve Durum</string>
+    <string name="widget_weather_desc">Canlı saat, tarih, pil ve odak durumu</string>
+    <string name="widget_media_name">Şimdi Çalınıyor</string>
+    <string name="widget_media_desc">Ana ekrandan sistem müzik çalmayı kontrol edin</string>
+    <string name="widget_calendar_name">Takvim</string>
+    <string name="widget_calendar_desc">Güncel gün, tarih ve aylık görünüm</string>
+    <string name="widget_battery_name">Piller</string>
+    <string name="widget_battery_desc">Canlı pil halkası ve şarj durumu</string>
+    <string name="widget_storage_name">Cihaz Depolaması</string>
+    <string name="widget_storage_desc">Dahili depolama kapasitesi ve boş alan</string>
+    <string name="widget_photos_name">Fotoğraf Karışımı</string>
+    <string name="widget_photos_desc">Ana ekranınızda seçilmiş sanat galerisi kartı</string>
+    <string name="widget_notes_name">Hızlı Notlar</string>
+    <string name="widget_notes_desc">Doğrudan ana ekranınızda etkileşimli kontrol listesi</string>
+
+    <!-- Wallpapers -->
+    <string name="wallpaper_aurora">İpek Dalgalar</string>
+    <string name="wallpaper_sunset">Altın Kumullar</string>
+    <string name="wallpaper_emerald">Alp Aurorası</string>
+    <string name="wallpaper_titanium">Uzay Titanyumu</string>
+    <string name="wallpaper_custom">Özel</string>
+    <string name="home_wallpaper_cd">Ana ekran duvar kağıdı</string>
+    <string name="lock_wallpaper_cd">Kilit ekranı duvar kağıdı</string>
+
+    <!-- Lock Clock & Notifications Modes -->
+    <string name="clock_style_classic">Klasik</string>
+    <string name="clock_style_editorial">Editoryal</string>
+    <string name="clock_style_rounded">Yuvarlatılmış</string>
+    <string name="clock_style_liquid">Sıvı Cam</string>
+    <string name="clock_tint_crystal">Kristal</string>
+    <string name="clock_tint_sky">Gökyüzü</string>
+    <string name="clock_tint_gold">Altın</string>
+    <string name="clock_tint_aurora">Aurora</string>
+    <string name="clock_tint_rose">Gül</string>
+    <string name="notif_mode_stack">Yığın</string>
+    <string name="notif_mode_list">Liste</string>
+    <string name="notif_mode_count">Sayı</string>
+
+    <!-- Built-in iOS Icons -->
+    <string name="ios_icon_safari">Safari</string>
+    <string name="ios_icon_app_store">App Store</string>
+    <string name="ios_icon_phone">Telefon</string>
+    <string name="ios_icon_messages">Mesajlar</string>
+    <string name="ios_icon_contacts">Kişiler</string>
+    <string name="ios_icon_camera">Kamera</string>
+    <string name="ios_icon_photos">Fotoğraflar</string>
+    <string name="ios_icon_mail">Mail</string>
+    <string name="ios_icon_maps">Harita</string>
+    <string name="ios_icon_calendar">Takvim</string>
+    <string name="ios_icon_clock">Saat</string>
+    <string name="ios_icon_notes">Notlar</string>
+    <string name="ios_icon_files">Dosyalar</string>
+    <string name="ios_icon_calculator">Hesap Makinesi</string>
+    <string name="ios_icon_settings">Ayarlar</string>
+    <string name="ios_icon_music">Müzik</string>
+    <string name="ios_icon_voice_memos">Sesli Notlar</string>
+    <string name="ios_icon_tv">TV</string>
+    <string name="ios_icon_weather">Hava Durumu</string>
+    <string name="ios_icon_health">Sağlık</string>
+    <string name="ios_icon_translate">Çeviri</string>
+    <string name="ios_icon_native">Yerel</string>
+
+    <!-- Default Layout & Notes -->
+    <string name="default_quick_note_1">Adı, şekli veya simgeyi özelleştirmek için bir simgeye uzun basın</string>
+    <string name="default_quick_note_2">Spotlight Arama ve Hesap Makinesi için aşağı kaydırın</string>
+    <string name="default_quick_note_3">Uygulama Arşivi için sağa kaydırın</string>
+    <string name="default_folder_utilities">Araçlar</string>
+    <string name="default_folder_title">Klasör</string>
+
+    <!-- Home Screen, Dock & Island -->
+    <string name="spotlight_search_cd">Spotlight Arama</string>
+    <string name="app_library_page_cd">Uygulama Arşivi sayfası</string>
+    <string name="dock_empty_hint">Dock\'a sabitlemek için bir uygulamaya uzun basın</string>
+    <string name="os_settings_label">OS Ayarları</string>
+    <string name="remove_item_cd">%1$s öğesini kaldır</string>
+    <string name="remove_folder_cd">Klasörü kaldır</string>
+    <string name="remove_widget_cd">%1$s araç takımını kaldır</string>
+    <string name="add_widget_short">Araç Takımı</string>
+    <string name="add_widget_button">Araç Takımı Ekle</string>
+    <string name="open_control_center_cd">Denetim Merkezi\'ni Aç</string>
+    <string name="battery_percent_cd">Pil %1$d%%</string>
+    <string name="active_timer_cd">Etkin sayaç</string>
+    <string name="focus_active_cd">Odak etkin</string>
+    <string name="focus_label">Odak</string>
+    <string name="charging_label">Şarj oluyor</string>
+    <string name="quick_timer_title">Hızlı Sayaç</string>
+    <string name="dynamic_island_title">Dynamic Island</string>
+    <string name="date_battery_fmt">%1$s · %2$d%% Pil</string>
+    <string name="stop_timer_cd">Sayacı durdur</string>
+    <string name="lock_screen_title">Kilit Ekranı</string>
+    <string name="media_playback_title">Medya Oynatma</string>
+    <string name="timer_1m_label">1dk Sayaç</string>
+    <string name="torch_label">El Feneri</string>
+    <string name="setup_label">Ayarlar</string>
+
+    <!-- Control Center -->
+    <string name="control_center_title">Denetim Merkezi</string>
+    <string name="battery_status_fmt">%1$d%% Pil</string>
+    <string name="battery_charging_suffix"> · Şarj oluyor</string>
+    <string name="close_control_center_cd">Denetim Merkezi\'ni Kapat</string>
+    <string name="wifi_label">Wi-Fi</string>
+    <string name="bluetooth_label">Bluetooth</string>
+    <string name="system_label">Sistem</string>
+    <string name="launcher_label">Başlatıcı</string>
+    <string name="media_playing_status">Çalıyor</string>
+    <string name="media_paused_status">Duraklatıldı</string>
+    <string name="previous_cd">Önceki</string>
+    <string name="play_pause_cd">Oynat veya Duraklat</string>
+    <string name="next_cd">Sonraki</string>
+    <string name="display_brightness_cd">Ekran Parlaklığı</string>
+    <string name="media_volume_cd">Medya Ses Seviyesi</string>
+    <string name="focus_mode_cd">Odak Modu</string>
+    <string name="focus_active_state">Etkin</string>
+    <string name="focus_off_state">Kapalı</string>
+    <string name="liquid_glass_wallpapers">Sıvı Cam ve Duvar Kağıtları</string>
+    <string name="wallpapers_launcher_settings_cd">Duvar Kağıtları ve Başlatıcı Ayarları</string>
+
+    <!-- Spotlight Search -->
+    <string name="spotlight_hint">Uygulama, matematik (24*7) veya web ara</string>
+    <string name="spotlight_suggested_apps">ÖNERİLEN UYGULAMALAR</string>
+    <string name="spotlight_calc_cd">Hesap makinesi sonucu</string>
+    <string name="spotlight_search_web_fmt">Web\'de \"%1$s\" ara</string>
+    <string name="spotlight_search_web_cd">Web\'de Ara</string>
+
+    <!-- App Library -->
+    <string name="app_library_title">Uygulama Arşivi</string>
+    <string name="app_library_search_hint">Uygulama Arşivi</string>
+    <string name="search_app_library_cd">Uygulama Arşivi\'nde Ara</string>
+    <string name="clear_search_cd">Aramayı temizle</string>
+    <string name="show_category_folders_cd">Kategori Klasörlerini Göster</string>
+    <string name="show_alpha_list_cd">Alfabetik Listeyi Göster</string>
+    <string name="category_count_fmt">%1$s (%2$d)</string>
+
+    <!-- Folder & Context Menu -->
+    <string name="folder_hint">Adlandırmak için başlığa dokunun · Çıkarmak için uzun basın</string>
+    <string name="edit_home_screen">Ana Ekranı Düzenle</string>
+    <string name="customize_app_icon">Simgeyi ve Adı Özelleştir</string>
+    <string name="move_earlier">Öne Taşı</string>
+    <string name="move_later">Arkaya Taşı</string>
+    <string name="move_to_dock">Dock\'a Taşı</string>
+    <string name="create_folder">Yeni Klasöre Taşı</string>
+    <string name="add_to_folder_fmt">\"%1$s\" Klasörüne Ekle</string>
+    <string name="move_to_page_fmt">%1$d. Sayfaya Taşı</string>
+    <string name="app_info">Uygulama Bilgisi</string>
+    <string name="remove_from_home">Ana Ekrandan Kaldır</string>
+    <string name="uninstall_app">Kaldır</string>
+    <string name="move_to_home_screen">Ana Ekrana Taşı</string>
+    <string name="remove_from_dock">Dock\'tan Kaldır</string>
+    <string name="add_to_home_screen">Ana Ekrana Ekle</string>
+    <string name="pin_to_dock">Dock\'a Sabitle</string>
+    <string name="remove_folder_menu">Klasörü Kaldır</string>
+    <string name="remove_widget_menu">Araç Takımını Kaldır</string>
+
+    <!-- Widget Gallery & Widgets -->
+    <string name="widgets_title">Araç Takımları</string>
+    <string name="widgets_subtitle">Geçerli Ana ekran sayfanıza eklemek için bir araç takımına dokunun.</string>
+    <string name="add_widget_cd_fmt">%1$s ekle</string>
+    <string name="focus_on_pill">Odak Açık</string>
+    <string name="tap_focus_pill">Odak</string>
+    <string name="wifi_connected_label">Wi-Fi Bağlı</string>
+    <string name="offline_label">Çevrimdışı</string>
+    <string name="media_controls_title">Medya Kontrolleri</string>
+    <string name="media_controls_hint">Oynatmak, duraklatmak veya parça atlamak için dokunun</string>
+    <string name="memories_tag">ANILAR</string>
+    <string name="device_power_label">Cihaz Gücü</string>
+    <string name="storage_free_fmt">%1$.1f GB boş</string>
+    <string name="storage_used_total_fmt">%1$.1f / %2$.0f GB kullanılıyor</string>
+    <string name="notes_widget_title">Notlar</string>
+    <string name="notes_pending_fmt">%1$d bekliyor</string>
+    <string name="toggle_note_cd">Notu işaretle</string>
+    <string name="delete_note_cd">Notu sil</string>
+    <string name="notes_placeholder">Hızlı hatırlatıcı ekle...</string>
+    <string name="save_reminder_cd">Hatırlatıcıyı kaydet</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">OS Launcher Ayarları</string>
+    <string name="wallpaper_settings">Duvar Kağıdı ve Ayarlar</string>
+    <string name="active_default_launcher">Etkin Varsayılan Ana Ekran</string>
+    <string name="set_default_launcher">Varsayılan Ana Ekran Yap</string>
+    <string name="active_default_launcher_sub">Sistem Ana Ekran tuşu buraya döner</string>
+    <string name="set_default_launcher_sub">OS Launcher\'ı cihazınızın ana uygulaması yapmak için dokunun</string>
+    <string name="lock_screen_face_id_title">Kilit Ekranı ve Face ID</string>
+    <string name="lock_now_button">Şimdi Kilitle</string>
+    <string name="show_lock_screen_launch">Açılışta Kilit Ekranını Göster</string>
+    <string name="show_lock_screen_launch_sub">Face ID animasyonlu iOS Kilit Ekranı ile başlat</string>
+    <string name="lock_screen_widgets">Kilit Ekranı Araç Takımları</string>
+    <string name="lock_screen_widgets_sub">Saatin altında Pil, Depolama, Sayaç ve Odağı göster</string>
+    <string name="clock_font_style">Saat Yazı Tipi</string>
+    <string name="optional_passcode_label">İsteğe Bağlı 4 Haneli Parola</string>
+    <string name="icon_packs_title">Özel Simge Paketleri</string>
+    <string name="icon_packs_shapes_title">Özel Simge Paketleri ve Şekiller</string>
+    <string name="import_zip_pack">.ZIP İçe Aktar</string>
+    <string name="import_images_pack">Görsel İçe Aktar</string>
+    <string name="builtin_ios_pack">Yerleşik iOS Simge Paketi</string>
+    <string name="system_android_icons">Sistem Android Simgeleri</string>
+    <string name="default_icon_set_sub">Varsayılan başlatıcı simge seti</string>
+    <string name="pack_zip_fmt">ZIP Paketi · %1$d simge</string>
+    <string name="pack_images_fmt">Görsel Paketi · %1$d simge</string>
+    <string name="pack_installed_fmt">Yüklü Tema · %1$d simge</string>
+    <string name="active_pack_cd">Etkin paket</string>
+    <string name="delete_pack_cd">Simge paketini sil</string>
+    <string name="global_icon_shape">Genel Simge Şekli</string>
+    <string name="tap_app_customize_hint">Simgesini, şeklini veya adını düzenlemek için bir uygulamaya dokunun</string>
+    <string name="phone_storage_title">Telefon Depolaması</string>
+    <string name="storage_detail_fmt">%2$.1f GB toplamdan %1$.1f GB kullanılıyor · Başlatıcı verisi %3$.1f MB (Önbellek %4$.1f MB)</string>
+    <string name="clear_cache_button">Önbelleği Temizle</string>
+    <string name="free_up_space">Alan Aç</string>
+    <string name="wallpapers_title">Duvar Kağıtları</string>
+    <string name="choose_photo">Fotoğraf Seç</string>
+    <string name="liquid_glass_material">Sıvı Cam Malzemesi</string>
+    <string name="icon_finish_title">Simge Görünümü</string>
+    <string name="ios_icon_pack_title">iOS Simge Paketi</string>
+    <string name="ios_icon_pack_sub">Safari, App Store, Mail, Fotoğraflar, Mesajlar ve fazlası</string>
+    <string name="ios_app_names_title">iOS Uygulama Adları</string>
+    <string name="ios_app_names_sub">Android adları yerine Safari, App Store, Fotoğraflar göster</string>
+    <string name="show_app_labels_title">Uygulama Adlarını Göster</string>
+    <string name="show_app_labels_sub">Ana ekran simgelerinin altında adları göster</string>
+    <string name="home_grid_density">Ana Ekran Izgara Yoğunluğu</string>
+    <string name="icons_per_row_fmt">Satır başına %1$d simge</string>
+    <string name="grid_cols_fmt">%1$dx</string>
+    <string name="edit_home_button">Ana Ekranı Düzenle</string>
+    <string name="reset_home_layout">Ana Ekran Düzenini Sıfırla</string>
+
+    <!-- App Customize Sheet -->
+    <string name="customize_app_title">Uygulamayı Özelleştir</string>
+    <string name="shape_label_fmt">Şekil: %1$s</string>
+    <string name="app_name_label">Uygulama Adı</string>
+    <string name="icon_shape_label">Simge Şekli</string>
+    <string name="icon_artwork_label">Simge Görseli</string>
+    <string name="default_icon_button">Varsayılan Simge</string>
+    <string name="assign_builtin_ios_icon">Yerleşik iOS Simgesi Ata</string>
+    <string name="pick_from_custom_packs">Özel Simge Paketlerinden Seç</string>
+    <string name="pack_count_fmt">%1$s (%2$d)</string>
+
+    <!-- Lock Screen & Face ID & Notifications -->
+    <string name="swipe_up_to_unlock">Kilidi açmak için yukarı kaydırın veya dokunun</string>
+    <string name="face_id_scanning">Face ID</string>
+    <string name="face_id_scanning_dots">Face ID taranıyor...</string>
+    <string name="face_id_unlocked">Kilit Açıldı</string>
+    <string name="lock_screen_torch">El Feneri</string>
+    <string name="lock_screen_camera">Kamera</string>
+    <string name="lock_screen_clear_notifications">Temizle</string>
+    <string name="lock_screen_add_reminder">Hatırlatıcı Ekle</string>
+    <string name="lock_screen_customize">Özelleştir</string>
+    <string name="customize_lock_screen_title">Kilit Ekranını Özelleştir</string>
+    <string name="wallpaper_short">Duvar Kağıdı</string>
+    <string name="lock_note_pill">Not</string>
+    <string name="enter_passcode">Parolayı Girin</string>
+    <string name="os_mobile_label">OS Mobil</string>
+    <string name="padlock_locked_cd">Kilitli, Face ID için dokunun</string>
+    <string name="free_storage_short_fmt">%1$.0fG boş</string>
+    <string name="quick_timer_cd">Hızlı Sayaç</string>
+    <string name="toggle_focus_cd">Odağı Aç/Kapat</string>
+    <string name="no_notifications_empty">Bildirim Yok · + Hatırlatıcı Ekle</string>
+    <string name="notif_count_one">1 Bildirim</string>
+    <string name="notif_count_many_fmt">%1$d Bildirim</string>
+    <string name="notif_more_fmt">+%1$d daha</string>
+    <string name="notification_center_title">Bildirim Merkezi</string>
+    <string name="reminder_chip">Hatırlatıcı</string>
+    <string name="collapse_stack_cd">Yığını daralt</string>
+    <string name="dismiss_notification_cd">Bildirimi kapat</string>
+    <string name="system_media_active">Sistem Medyası Etkin</string>
+    <string name="new_lock_reminder_title">Yeni Kilit Ekranı Hatırlatıcısı</string>
+    <string name="reminder_title_label">Başlık</string>
+    <string name="reminder_title_hint">ör. Geri ara veya kontrol et</string>
+    <string name="reminder_details_label">Ayrıntılar</string>
+    <string name="reminder_details_hint">İsteğe bağlı hatırlatıcı notu</string>
+    <string name="post_status_bar_title">Android durum çubuğuna da gönder</string>
+    <string name="post_status_bar_granted_sub">Gerçek bir Android bildirimi gönderir</string>
+    <string name="post_status_bar_perm_sub">Etkinleştirilirse bildirim izni ister</string>
+    <string name="notif_channel_name">Kilit Ekranı Hatırlatıcıları</string>
+    <string name="notif_channel_desc">OS Launcher içinde oluşturulan hatırlatıcılar ve cihaz uyarıları</string>
+    <string name="notif_reminder_default_title">Hatırlatıcı</string>
+    <string name="notif_reminder_default_body">Ana Ekranda görüntülemek için dokunun</string>
+    <string name="notif_app_reminders">Hatırlatıcılar</string>
+    <string name="notif_app_clock">Saat</string>
+    <string name="notif_timer_running">Sayaç Çalışıyor</string>
+    <string name="notif_timer_remaining_fmt">%1$s kaldı</string>
+    <string name="notif_time_now">şimdi</string>
+    <string name="notif_app_focus">Odak</string>
+    <string name="notif_focus_on">Odak Modu Açık</string>
+    <string name="notif_focus_body">Ana ve Kilit Ekranında sade görseller etkin.</string>
+    <string name="notif_active_label">Etkin</string>
+    <string name="notif_app_battery">Pil</string>
+    <string name="notif_charging_fmt">Şarj oluyor · %1$d%%</string>
+    <string name="notif_battery_full">Pil tamamen doldu.</string>
+    <string name="notif_battery_connected">Cihaz güce bağlı.</string>
+    <string name="notif_low_battery_fmt">Düşük Pil · %1$d%%</string>
+    <string name="notif_low_battery_body">Odağı açmayı veya şarj cihazı bağlamayı düşünün.</string>
+    <string name="notif_quick_note_title">Hızlı Not</string>
+    <string name="notif_today_label">Bugün</string>
+    <string name="notif_system_label">Sistem</string>
+    <string name="notif_storage_avail_fmt">%1$.1f GB Kullanılabilir</string>
+    <string name="notif_storage_used_fmt">%2$.1f GB toplamdan %1$.1f GB kullanılıyor · İncelemek için dokunun</string>
+    <string name="notif_setup_label">Kurulum</string>
+    <string name="notif_default_launcher_title">Varsayılan Ana Ekran Yap</string>
+    <string name="notif_default_launcher_body">Ana Ekran tuşuna basıldığında otomatik açılması için kilidi açıp dokunun.</string>
+
+    <!-- ViewModel Toasts & Pack Names -->
+    <string name="toast_unable_open_app">Uygulama açılamadı</string>
+    <string name="toast_importing_pack">Simge paketi içe aktarılıyor...</string>
+    <string name="toast_imported_pack_fmt">\"%1$s\" içe aktarıldı (%2$d simge)</string>
+    <string name="toast_no_png_in_zip">ZIP içinde PNG/WEBP simge bulunamadı</string>
+    <string name="toast_added_images_fmt">%2$s paketine %1$d simge eklendi</string>
+    <string name="toast_unable_import_images">Seçilen görseller içe aktarılamadı</string>
+    <string name="toast_applied_pack_fmt">\"%1$s\" uygulandı</string>
+    <string name="toast_using_default_icons">Varsayılan / iOS simgeleri kullanılıyor</string>
+    <string name="toast_removed_pack_fmt">\"%1$s\" kaldırıldı</string>
+    <string name="toast_custom_icon_applied">Özel simge uygulandı</string>
+    <string name="toast_could_not_load_image">Seçilen görsel yüklenemedi</string>
+    <string name="toast_restored_default_icon">Varsayılan simge ve ad geri yüklendi</string>
+    <string name="toast_cleared_cache_fmt">%1$.1f MB önbellek temizlendi</string>
+    <string name="toast_cache_clean">Başlatıcı önbelleği zaten temiz</string>
+    <string name="toast_added_home">Ana Ekrana Eklendi</string>
+    <string name="toast_already_on_page">Zaten bu sayfada</string>
+    <string name="toast_already_in_dock">Zaten Dock\'ta</string>
+    <string name="toast_home_reset">Ana ekran düzeni sıfırlandı</string>
+    <string name="toast_flashlight_unavailable">Bu cihazda el feneri kullanılamıyor</string>
+    <string name="toast_timer_finished">Sayaç bitti</string>
+    <string name="toast_camera_unavailable">Bu cihazda kamera uygulaması kullanılamıyor</string>
+    <string name="toast_reminder_added">Hatırlatıcı Kilit Ekranına eklendi</string>
+    <string name="custom_pack_default_name_fmt">Özel Paket %1$d</string>
+    <string name="imported_icon_pack_fallback">İçe Aktarılan Simge Paketi</string>
+
+    <!-- VIP Lifetime One-Time Purchase -->
+    <string name="vip_badge">VIP</string>
+    <string name="vip_lifetime_badge">ÖMÜR BOYU VIP</string>
+    <string name="vip_card_title">OS Launcher VIP</string>
+    <string name="vip_card_subtitle_locked">Özel simge paketleri, lüks cam, şekiller ve Kilit Ekranı stüdyosunu açın</string>
+    <string name="vip_card_subtitle_unlocked">Ömür boyu VIP etkin · Tüm Pro paketler, cam stilleri ve şekiller açık</string>
+    <string name="vip_upgrade_button">Yükselt</string>
+    <string name="vip_manage_button">Etkin</string>
+    <string name="vip_sheet_title">OS Launcher VIP</string>
+    <string name="vip_sheet_subtitle">Tek sefer ödeyin, tüm Pro özelleştirme özelliklerini sonsuza dek açın. Abonelik yok.</string>
+    <string name="vip_one_time_pill">TEK SEFERLİK SATIN ALMA</string>
+    <string name="vip_unlocked_banner_title">Ömür Boyu VIP Açıldı</string>
+    <string name="vip_unlocked_banner_desc">Teşekkürler! Tüm özel simge paketleri, cam kaplamalar, şekiller ve Kilit Ekranı stilleri etkin.</string>
+    <string name="vip_perk_icon_packs_title">Özel Simge Paketleri (.ZIP ve Fotoğraf)</string>
+    <string name="vip_perk_icon_packs_desc">ZIP simge paketlerini, fotoğraf setlerini ve yüklü Play simge temalarını içe aktarın</string>
+    <string name="vip_perk_glass_wallpapers_title">Lüks Sıvı Cam ve Duvar Kağıtları</string>
+    <string name="vip_perk_glass_wallpapers_desc">Sıvı Koyu, Sıvı Buzlu, Sıvı Cam Simgeler ve özel fotoğraf duvar kağıtlarını açın</string>
+    <string name="vip_perk_shapes_artwork_title">Pro Şekiller ve Özel Uygulama Görselleri</string>
+    <string name="vip_perk_shapes_artwork_desc">Mücevher, Damla ve Yaprak şekilleriyle her uygulama için özel görselleri açın</string>
+    <string name="vip_perk_lock_screen_title">Kilit Ekranı Pro Stüdyo ve Parola</string>
+    <string name="vip_perk_lock_screen_desc">Editoryal ve Sıvı Cam saat rakamları, özel renkler ve 4 haneli parola kilidi</string>
+    <string name="vip_buy_button_fmt">Ömür Boyu VIP Satın Al · %1$s</string>
+    <string name="vip_buy_button_generic">Ömür Boyu VIP Satın Al</string>
+    <string name="vip_restore_button">Satın Alımı Geri Yükle</string>
+    <string name="vip_retry_store_button">Mağaza Bağlantısını Yenile</string>
+    <string name="vip_store_loading">Google Play Store\'a bağlanılıyor...</string>
+    <string name="vip_billing_unavailable">Bu cihazda Google Play Faturalandırma kullanılamıyor. VIP satın almak veya geri yüklemek için Google Play\'den yükleyin.</string>
+    <string name="vip_product_not_configured">\"os_launcher_vip_lifetime\" tek seferlik ürünü Play Console\'da etkinleştirme bekliyor.</string>
+    <string name="vip_billing_error">Play Store isteği tamamlanamadı. Lütfen tekrar deneyin.</string>
+    <string name="vip_billing_connecting">Google Play\'e bağlanılıyor...</string>
+    <string name="vip_purchase_cancelled">Satın alma iptal edildi</string>
+    <string name="vip_purchase_pending">Satın alma Google Play onayı bekliyor</string>
+    <string name="vip_unlocked_toast">Ömür Boyu VIP açıldı!</string>
+    <string name="vip_no_purchases_found">Bu Google hesabında önceki VIP satın alımı bulunamadı</string>
+    <string name="vip_required_toast">Bu özellik için Ömür Boyu VIP gereklidir</string>
+</resources>

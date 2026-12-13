@@ -1,0 +1,410 @@
+<resources>
+    <string name="app_name">OS Launcher</string>
+
+    <!-- Common -->
+    <string name="search_placeholder">بحث</string>
+    <string name="done_button">تم</string>
+    <string name="cancel_button">إلغاء</string>
+    <string name="save_button">حفظ</string>
+    <string name="off_button">إيقاف</string>
+    <string name="add_button">إضافة</string>
+    <string name="open_button">فتح</string>
+    <string name="clear_button">مسح</string>
+    <string name="default_button">افتراضي</string>
+    <string name="reset_all_button">إعادة تعيين الكل</string>
+    <string name="delete_button">حذف</string>
+
+    <!-- Categories -->
+    <string name="cat_social">التواصل الاجتماعي</string>
+    <string name="cat_productivity">الإنتاجية والمالية</string>
+    <string name="cat_entertainment">الترفيه</string>
+    <string name="cat_creativity">الإبداع</string>
+    <string name="cat_utilities">الأدوات</string>
+    <string name="cat_games">الألعاب</string>
+    <string name="cat_information">المعلومات والقراءة</string>
+    <string name="cat_shopping">التسوق والطعام</string>
+    <string name="cat_other">أخرى</string>
+
+    <!-- Glass Styles & Icon Finishes & Shapes -->
+    <string name="glass_clear_name">زجاج سائل شفاف</string>
+    <string name="glass_clear_short">شفاف</string>
+    <string name="glass_clear_sub">زجاج كريستالي شفاف بحواف لامعة</string>
+    <string name="glass_dark_name">زجاج سائل داكن</string>
+    <string name="glass_dark_short">داكن</string>
+    <string name="glass_dark_sub">زجاج أوبسيديان داكن لتباين عالٍ</string>
+    <string name="glass_light_name">زجاج سائل مصنفر</string>
+    <string name="glass_light_short">مصنفر</string>
+    <string name="glass_light_sub">زجاج لؤلؤي مصنفر ومشرق</string>
+
+    <string name="icon_finish_vivid">iOS حيوي</string>
+    <string name="icon_finish_liquid">زجاج سائل</string>
+
+    <string name="shape_squircle">مربع دائري</string>
+    <string name="shape_circle">دائرة</string>
+    <string name="shape_rounded">مستدير</string>
+    <string name="shape_gem">جوهرة</string>
+    <string name="shape_teardrop">قطرة</string>
+    <string name="shape_leaf">ورقة</string>
+    <string name="shape_global_fmt">عام (%1$s)</string>
+
+    <!-- Widgets -->
+    <string name="widget_weather_name">الساعة والحالة</string>
+    <string name="widget_weather_desc">الوقت والتاريخ والبطارية وحالة التركيز مباشرة</string>
+    <string name="widget_media_name">قيد التشغيل</string>
+    <string name="widget_media_desc">التحكم في تشغيل الموسيقى مباشرة من الشاشة الرئيسية</string>
+    <string name="widget_calendar_name">التقويم</string>
+    <string name="widget_calendar_desc">اليوم والتاريخ الحالي والعرض الشهري</string>
+    <string name="widget_battery_name">البطاريات</string>
+    <string name="widget_battery_desc">حلقة طاقة الجهاز وحالة الشحن مباشرة</string>
+    <string name="widget_storage_name">مساحة تخزين الجهاز</string>
+    <string name="widget_storage_desc">سعة التخزين الداخلية والمساحة المتوفرة</string>
+    <string name="widget_photos_name">تبديل الصور</string>
+    <string name="widget_photos_desc">بطاقة معرض فنية مختارة على الشاشة الرئيسية</string>
+    <string name="widget_notes_name">ملاحظات سريعة</string>
+    <string name="widget_notes_desc">قائمة مهام تفاعلية مباشرة على الشاشة الرئيسية</string>
+
+    <!-- Wallpapers -->
+    <string name="wallpaper_aurora">أمواج حريرية</string>
+    <string name="wallpaper_sunset">كثبان ذهبية</string>
+    <string name="wallpaper_emerald">شفق جبال الألب</string>
+    <string name="wallpaper_titanium">تيتانيوم فضائي</string>
+    <string name="wallpaper_custom">مخصص</string>
+    <string name="home_wallpaper_cd">خلفية الشاشة الرئيسية</string>
+    <string name="lock_wallpaper_cd">خلفية شاشة القفل</string>
+
+    <!-- Lock Clock & Notifications Modes -->
+    <string name="clock_style_classic">كلاسيكي</string>
+    <string name="clock_style_editorial">تحريري</string>
+    <string name="clock_style_rounded">مستدير</string>
+    <string name="clock_style_liquid">زجاج سائل</string>
+    <string name="clock_tint_crystal">كريستال</string>
+    <string name="clock_tint_sky">سماوي</string>
+    <string name="clock_tint_gold">ذهبي</string>
+    <string name="clock_tint_aurora">شفق</string>
+    <string name="clock_tint_rose">وردي</string>
+    <string name="notif_mode_stack">مكدس</string>
+    <string name="notif_mode_list">قائمة</string>
+    <string name="notif_mode_count">العدد</string>
+
+    <!-- Built-in iOS Icons -->
+    <string name="ios_icon_safari">Safari</string>
+    <string name="ios_icon_app_store">App Store</string>
+    <string name="ios_icon_phone">الهاتف</string>
+    <string name="ios_icon_messages">الرسائل</string>
+    <string name="ios_icon_contacts">جهات الاتصال</string>
+    <string name="ios_icon_camera">الكاميرا</string>
+    <string name="ios_icon_photos">الصور</string>
+    <string name="ios_icon_mail">البريد</string>
+    <string name="ios_icon_maps">الخرائط</string>
+    <string name="ios_icon_calendar">التقويم</string>
+    <string name="ios_icon_clock">الساعة</string>
+    <string name="ios_icon_notes">الملاحظات</string>
+    <string name="ios_icon_files">الملفات</string>
+    <string name="ios_icon_calculator">الحاسبة</string>
+    <string name="ios_icon_settings">الإعدادات</string>
+    <string name="ios_icon_music">الموسيقى</string>
+    <string name="ios_icon_voice_memos">المذكرات الصوتية</string>
+    <string name="ios_icon_tv">TV</string>
+    <string name="ios_icon_weather">الطقس</string>
+    <string name="ios_icon_health">صحتي</string>
+    <string name="ios_icon_translate">الترجمة</string>
+    <string name="ios_icon_native">أصلي</string>
+
+    <!-- Default Layout & Notes -->
+    <string name="default_quick_note_1">اضغط مطولاً على أي أيقونة لتخصيص الاسم أو الشكل أو الصورة</string>
+    <string name="default_quick_note_2">اسحب لأسفل لفتح بحث Spotlight والحاسبة</string>
+    <string name="default_quick_note_3">اسحب لليمين لتصفح مكتبة التطبيقات</string>
+    <string name="default_folder_utilities">الأدوات</string>
+    <string name="default_folder_title">مجلد</string>
+
+    <!-- Home Screen, Dock & Island -->
+    <string name="spotlight_search_cd">بحث Spotlight</string>
+    <string name="app_library_page_cd">صفحة مكتبة التطبيقات</string>
+    <string name="dock_empty_hint">اضغط مطولاً على أي تطبيق لتثبيته في الشريط</string>
+    <string name="os_settings_label">إعدادات OS</string>
+    <string name="remove_item_cd">إزالة %1$s</string>
+    <string name="remove_folder_cd">إزالة المجلد</string>
+    <string name="remove_widget_cd">إزالة %1$s</string>
+    <string name="add_widget_short">أداة</string>
+    <string name="add_widget_button">إضافة أداة</string>
+    <string name="open_control_center_cd">فتح مركز التحكم</string>
+    <string name="battery_percent_cd">البطارية %1$d%%</string>
+    <string name="active_timer_cd">مؤقت نشط</string>
+    <string name="focus_active_cd">التركيز نشط</string>
+    <string name="focus_label">التركيز</string>
+    <string name="charging_label">جاري الشحن</string>
+    <string name="quick_timer_title">مؤقت سريع</string>
+    <string name="dynamic_island_title">الجزيرة التفاعلية</string>
+    <string name="date_battery_fmt">%1$s · %2$d%% البطارية</string>
+    <string name="stop_timer_cd">إيقاف المؤقت</string>
+    <string name="lock_screen_title">شاشة القفل</string>
+    <string name="media_playback_title">تشغيل الوسائط</string>
+    <string name="timer_1m_label">مؤقت 1 د</string>
+    <string name="torch_label">المصباح</string>
+    <string name="setup_label">الإعداد</string>
+
+    <!-- Control Center -->
+    <string name="control_center_title">مركز التحكم</string>
+    <string name="battery_status_fmt">%1$d%% البطارية</string>
+    <string name="battery_charging_suffix"> · جاري الشحن</string>
+    <string name="close_control_center_cd">إغلاق مركز التحكم</string>
+    <string name="wifi_label">Wi-Fi</string>
+    <string name="bluetooth_label">بلوتوث</string>
+    <string name="system_label">النظام</string>
+    <string name="launcher_label">المشغّل</string>
+    <string name="media_playing_status">قيد التشغيل</string>
+    <string name="media_paused_status">متوقف مؤقتاً</string>
+    <string name="previous_cd">السابق</string>
+    <string name="play_pause_cd">تشغيل أو إيقاف مؤقت</string>
+    <string name="next_cd">التالي</string>
+    <string name="display_brightness_cd">سطوع الشاشة</string>
+    <string name="media_volume_cd">مستوى صوت الوسائط</string>
+    <string name="focus_mode_cd">نمط التركيز</string>
+    <string name="focus_active_state">نشط</string>
+    <string name="focus_off_state">متوقف</string>
+    <string name="liquid_glass_wallpapers">الزجاج السائل والخلفيات</string>
+    <string name="wallpapers_launcher_settings_cd">الخلفيات وإعدادات المشغّل</string>
+
+    <!-- Spotlight Search -->
+    <string name="spotlight_hint">ابحث عن تطبيقات أو حسابات (24*7) أو الويب</string>
+    <string name="spotlight_suggested_apps">التطبيقات المقترحة</string>
+    <string name="spotlight_calc_cd">نتيجة الحاسبة</string>
+    <string name="spotlight_search_web_fmt">البحث في الويب عن \"%1$s\"</string>
+    <string name="spotlight_search_web_cd">البحث في الويب</string>
+
+    <!-- App Library -->
+    <string name="app_library_title">مكتبة التطبيقات</string>
+    <string name="app_library_search_hint">مكتبة التطبيقات</string>
+    <string name="search_app_library_cd">البحث في مكتبة التطبيقات</string>
+    <string name="clear_search_cd">مسح البحث</string>
+    <string name="show_category_folders_cd">عرض مجلدات الفئات</string>
+    <string name="show_alpha_list_cd">عرض القائمة الأبجدية</string>
+    <string name="category_count_fmt">%1$s (%2$d)</string>
+
+    <!-- Folder & Context Menu -->
+    <string name="folder_hint">اضغط على العنوان لإعادة التسمية · اضغط مطولاً على التطبيق لإخراجه</string>
+    <string name="edit_home_screen">تعديل الشاشة الرئيسية</string>
+    <string name="customize_app_icon">تخصيص الأيقونة والاسم</string>
+    <string name="move_earlier">تحريك للأمام</string>
+    <string name="move_later">تحريك للخلف</string>
+    <string name="move_to_dock">نقل إلى الشريط</string>
+    <string name="create_folder">نقل إلى مجلد جديد</string>
+    <string name="add_to_folder_fmt">إضافة إلى \"%1$s\"</string>
+    <string name="move_to_page_fmt">نقل إلى الصفحة %1$d</string>
+    <string name="app_info">معلومات التطبيق</string>
+    <string name="remove_from_home">إزالة من الشاشة الرئيسية</string>
+    <string name="uninstall_app">إلغاء التثبيت</string>
+    <string name="move_to_home_screen">نقل إلى الشاشة الرئيسية</string>
+    <string name="remove_from_dock">إزالة من الشريط</string>
+    <string name="add_to_home_screen">إضافة إلى الشاشة الرئيسية</string>
+    <string name="pin_to_dock">تثبيت في الشريط</string>
+    <string name="remove_folder_menu">إزالة المجلد</string>
+    <string name="remove_widget_menu">إزالة الأداة</string>
+
+    <!-- Widget Gallery & Widgets -->
+    <string name="widgets_title">الأدوات</string>
+    <string name="widgets_subtitle">اضغط على أي أداة لإضافتها إلى صفحتك الرئيسية الحالية.</string>
+    <string name="add_widget_cd_fmt">إضافة %1$s</string>
+    <string name="focus_on_pill">التركيز مفعّل</string>
+    <string name="tap_focus_pill">انقر للتركيز</string>
+    <string name="wifi_connected_label">Wi-Fi متصل</string>
+    <string name="offline_label">غير متصل</string>
+    <string name="media_controls_title">عناصر تحكم الوسائط</string>
+    <string name="media_controls_hint">اضغط على الأزرار للتشغيل أو الإيقاف أو التخطي</string>
+    <string name="memories_tag">الذكريات</string>
+    <string name="device_power_label">طاقة الجهاز</string>
+    <string name="storage_free_fmt">%1$.1f غيغابايت متوفرة</string>
+    <string name="storage_used_total_fmt">%1$.1f / %2$.0f غيغابايت مستخدمة</string>
+    <string name="notes_widget_title">الملاحظات</string>
+    <string name="notes_pending_fmt">%1$d معلّقة</string>
+    <string name="toggle_note_cd">تبديل حالة الملاحظة</string>
+    <string name="delete_note_cd">حذف الملاحظة</string>
+    <string name="notes_placeholder">أضف تذكيراً سريعاً...</string>
+    <string name="save_reminder_cd">حفظ التذكير</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">إعدادات OS Launcher</string>
+    <string name="wallpaper_settings">الخلفيات والإعدادات</string>
+    <string name="active_default_launcher">مشغّل الشاشة الافتراضي النشط</string>
+    <string name="set_default_launcher">تعيين كمشغّل رئيسي افتراضي</string>
+    <string name="active_default_launcher_sub">الضغط على زر الرئيسية يعود إلى هنا</string>
+    <string name="set_default_launcher_sub">انقر لجعل OS Launcher تطبيق الرئيسية الافتراضي</string>
+    <string name="lock_screen_face_id_title">شاشة القفل وFace ID</string>
+    <string name="lock_now_button">قفل الآن</string>
+    <string name="show_lock_screen_launch">إظهار شاشة القفل عند التشغيل</string>
+    <string name="show_lock_screen_launch_sub">البدء بشاشة قفل iOS مع حركة Face ID</string>
+    <string name="lock_screen_widgets">أدوات شاشة القفل</string>
+    <string name="lock_screen_widgets_sub">عرض البطارية والتخزين والمؤقت والتركيز أسفل الساعة</string>
+    <string name="clock_font_style">نمط خط الساعة</string>
+    <string name="optional_passcode_label">رمز دخول اختياري من 4 أرقام</string>
+    <string name="icon_packs_title">حزم الأيقونات المخصصة</string>
+    <string name="icon_packs_shapes_title">حزم الأيقونات والأشكال المخصصة</string>
+    <string name="import_zip_pack">استيراد .ZIP</string>
+    <string name="import_images_pack">استيراد صور</string>
+    <string name="builtin_ios_pack">حزمة أيقونات iOS المدمجة</string>
+    <string name="system_android_icons">أيقونات نظام Android</string>
+    <string name="default_icon_set_sub">مجموعة أيقونات المشغّل الافتراضية</string>
+    <string name="pack_zip_fmt">حزمة ZIP · %1$d أيقونة</string>
+    <string name="pack_images_fmt">حزمة صور · %1$d أيقونة</string>
+    <string name="pack_installed_fmt">سمة مثبتة · %1$d أيقونة</string>
+    <string name="active_pack_cd">الحزمة النشطة</string>
+    <string name="delete_pack_cd">حذف حزمة الأيقونات</string>
+    <string name="global_icon_shape">الشكل العام للأيقونات</string>
+    <string name="tap_app_customize_hint">اضغط على تطبيق لتعديل أيقونته أو شكله أو اسمه</string>
+    <string name="phone_storage_title">تخزين الهاتف</string>
+    <string name="storage_detail_fmt">مستخدم %1$.1f غيغابايت من %2$.1f غيغابايت · بيانات المشغّل %3$.1f ميغابايت (الذاكرة المؤقتة %4$.1f ميغابايت)</string>
+    <string name="clear_cache_button">مسح الذاكرة المؤقتة</string>
+    <string name="free_up_space">تحرير المساحة</string>
+    <string name="wallpapers_title">الخلفيات</string>
+    <string name="choose_photo">اختر صورة</string>
+    <string name="liquid_glass_material">مادة الزجاج السائل</string>
+    <string name="icon_finish_title">مظهر الأيقونات</string>
+    <string name="ios_icon_pack_title">حزمة أيقونات iOS</string>
+    <string name="ios_icon_pack_sub">Safari وApp Store والبريد والصور والرسائل والمزيد</string>
+    <string name="ios_app_names_title">أسماء تطبيقات iOS</string>
+    <string name="ios_app_names_sub">عرض Safari وApp Store والصور بدلاً من أسماء Android</string>
+    <string name="show_app_labels_title">إظهار أسماء التطبيقات</string>
+    <string name="show_app_labels_sub">عرض أسماء التطبيقات أسفل أيقونات الشاشة الرئيسية</string>
+    <string name="home_grid_density">كثافة شبكة الشاشة الرئيسية</string>
+    <string name="icons_per_row_fmt">%1$d أيقونات في الصف</string>
+    <string name="grid_cols_fmt">%1$dx</string>
+    <string name="edit_home_button">تعديل الرئيسية</string>
+    <string name="reset_home_layout">إعادة تعيين تخطيط الشاشة الرئيسية</string>
+
+    <!-- App Customize Sheet -->
+    <string name="customize_app_title">تخصيص التطبيق</string>
+    <string name="shape_label_fmt">الشكل: %1$s</string>
+    <string name="app_name_label">اسم التطبيق</string>
+    <string name="icon_shape_label">شكل الأيقونة</string>
+    <string name="icon_artwork_label">صورة الأيقونة</string>
+    <string name="default_icon_button">الأيقونة الافتراضية</string>
+    <string name="assign_builtin_ios_icon">تعيين أيقونة iOS مدمجة</string>
+    <string name="pick_from_custom_packs">الاختيار من الحزم المخصصة</string>
+    <string name="pack_count_fmt">%1$s (%2$d)</string>
+
+    <!-- Lock Screen & Face ID & Notifications -->
+    <string name="swipe_up_to_unlock">اسحب لأعلى أو انقر للفتح</string>
+    <string name="face_id_scanning">Face ID</string>
+    <string name="face_id_scanning_dots">جاري فحص Face ID...</string>
+    <string name="face_id_unlocked">تم الفتح</string>
+    <string name="lock_screen_torch">المصباح</string>
+    <string name="lock_screen_camera">الكاميرا</string>
+    <string name="lock_screen_clear_notifications">مسح</string>
+    <string name="lock_screen_add_reminder">إضافة تذكير</string>
+    <string name="lock_screen_customize">تخصيص</string>
+    <string name="customize_lock_screen_title">تخصيص شاشة القفل</string>
+    <string name="wallpaper_short">الخلفية</string>
+    <string name="lock_note_pill">ملاحظة</string>
+    <string name="enter_passcode">أدخل رمز الدخول</string>
+    <string name="os_mobile_label">OS Mobile</string>
+    <string name="padlock_locked_cd">مقفل، انقر لفتح Face ID</string>
+    <string name="free_storage_short_fmt">%1$.0fG متاح</string>
+    <string name="quick_timer_cd">مؤقت سريع</string>
+    <string name="toggle_focus_cd">تبديل التركيز</string>
+    <string name="no_notifications_empty">لا توجد إشعارات · + إضافة تذكير</string>
+    <string name="notif_count_one">إشعار واحد</string>
+    <string name="notif_count_many_fmt">%1$d إشعارات</string>
+    <string name="notif_more_fmt">+%1$d المزيد</string>
+    <string name="notification_center_title">مركز الإشعارات</string>
+    <string name="reminder_chip">تذكير</string>
+    <string name="collapse_stack_cd">طي المكدس</string>
+    <string name="dismiss_notification_cd">تجاهل الإشعار</string>
+    <string name="system_media_active">وسائط النظام نشطة</string>
+    <string name="new_lock_reminder_title">تذكير جديد لشاشة القفل</string>
+    <string name="reminder_title_label">العنوان</string>
+    <string name="reminder_title_hint">مثلاً: مراجعة العمل أو معاودة الاتصال</string>
+    <string name="reminder_details_label">التفاصيل</string>
+    <string name="reminder_details_hint">ملاحظة تذكير اختيارية</string>
+    <string name="post_status_bar_title">النشر أيضاً في شريط حالة Android</string>
+    <string name="post_status_bar_granted_sub">يرسل إشعار Android فعلياً</string>
+    <string name="post_status_bar_perm_sub">يطلب إذن الإشعارات عند التفعيل</string>
+    <string name="notif_channel_name">تذكيرات شاشة القفل</string>
+    <string name="notif_channel_desc">التذكيرات وتنبيهات الجهاز المنشأة داخل OS Launcher</string>
+    <string name="notif_reminder_default_title">تذكير</string>
+    <string name="notif_reminder_default_body">انقر للعرض على الشاشة الرئيسية</string>
+    <string name="notif_app_reminders">التذكيرات</string>
+    <string name="notif_app_clock">الساعة</string>
+    <string name="notif_timer_running">المؤقت قيد التشغيل</string>
+    <string name="notif_timer_remaining_fmt">متبقي %1$s</string>
+    <string name="notif_time_now">الآن</string>
+    <string name="notif_app_focus">التركيز</string>
+    <string name="notif_focus_on">نمط التركيز مفعّل</string>
+    <string name="notif_focus_body">المؤشرات البصرية المبسطة نشطة على الشاشة الرئيسية وشاشة القفل.</string>
+    <string name="notif_active_label">نشط</string>
+    <string name="notif_app_battery">البطارية</string>
+    <string name="notif_charging_fmt">جاري الشحن · %1$d%%</string>
+    <string name="notif_battery_full">البطارية مشحونة بالكامل.</string>
+    <string name="notif_battery_connected">الجهاز متصل بالطاقة.</string>
+    <string name="notif_low_battery_fmt">بطارية منخفضة · %1$d%%</string>
+    <string name="notif_low_battery_body">يُفضل تفعيل التركيز أو توصيل الشاحن.</string>
+    <string name="notif_quick_note_title">ملاحظة سريعة</string>
+    <string name="notif_today_label">اليوم</string>
+    <string name="notif_system_label">النظام</string>
+    <string name="notif_storage_avail_fmt">%1$.1f غيغابايت متاحة</string>
+    <string name="notif_storage_used_fmt">مستخدم %1$.1f غيغابايت من %2$.1f غيغابايت · انقر لفحص التخزين</string>
+    <string name="notif_setup_label">الإعداد</string>
+    <string name="notif_default_launcher_title">التعيين كتطبيق الرئيسية الافتراضي</string>
+    <string name="notif_default_launcher_body">افتح القفل وانقر لفتح OS Launcher تلقائياً عند الضغط على زر الرئيسية.</string>
+
+    <!-- ViewModel Toasts & Pack Names -->
+    <string name="toast_unable_open_app">تعذر فتح التطبيق</string>
+    <string name="toast_importing_pack">جاري استيراد حزمة الأيقونات...</string>
+    <string name="toast_imported_pack_fmt">تم استيراد \"%1$s\" (%2$d أيقونة)</string>
+    <string name="toast_no_png_in_zip">لم يتم العثور على أيقونات PNG/WEBP في ملف ZIP</string>
+    <string name="toast_added_images_fmt">تمت إضافة %1$d أيقونة إلى %2$s</string>
+    <string name="toast_unable_import_images">تعذر استيراد الصور المحددة</string>
+    <string name="toast_applied_pack_fmt">تم تطبيق \"%1$s\"</string>
+    <string name="toast_using_default_icons">يتم استخدام الأيقونات الافتراضية / iOS</string>
+    <string name="toast_removed_pack_fmt">تمت إزالة \"%1$s\"</string>
+    <string name="toast_custom_icon_applied">تم تطبيق الأيقونة المخصصة</string>
+    <string name="toast_could_not_load_image">تعذر تحميل الصورة المحددة</string>
+    <string name="toast_restored_default_icon">تمت استعادة الأيقونة والاسم الافتراضيين</string>
+    <string name="toast_cleared_cache_fmt">تم مسح %1$.1f ميغابايت من الذاكرة المؤقتة</string>
+    <string name="toast_cache_clean">الذاكرة المؤقتة للمشغّل نظيفة بالفعل</string>
+    <string name="toast_added_home">تمت الإضافة إلى الشاشة الرئيسية</string>
+    <string name="toast_already_on_page">موجود بالفعل في هذه الصفحة</string>
+    <string name="toast_already_in_dock">موجود بالفعل في الشريط</string>
+    <string name="toast_home_reset">تمت إعادة تعيين تخطيط الشاشة الرئيسية</string>
+    <string name="toast_flashlight_unavailable">المصباح غير متاح على هذا الجهاز</string>
+    <string name="toast_timer_finished">انتهى المؤقت</string>
+    <string name="toast_camera_unavailable">تطبيق الكاميرا غير متاح على هذا الجهاز</string>
+    <string name="toast_reminder_added">تمت إضافة التذكير إلى شاشة القفل</string>
+    <string name="custom_pack_default_name_fmt">حزمة مخصصة %1$d</string>
+    <string name="imported_icon_pack_fallback">حزمة أيقونات مستوردة</string>
+
+    <!-- VIP Lifetime One-Time Purchase -->
+    <string name="vip_badge">VIP</string>
+    <string name="vip_lifetime_badge">VIP مدى الحياة</string>
+    <string name="vip_card_title">OS Launcher VIP</string>
+    <string name="vip_card_subtitle_locked">افتح حزم الأيقونات المخصصة والزجاج الفاخر والأشكال واستوديو شاشة القفل</string>
+    <string name="vip_card_subtitle_unlocked">VIP مدى الحياة نشط · جميع الحزم الاحترافية والزجاج والأشكال مفتوحة</string>
+    <string name="vip_upgrade_button">ترقية</string>
+    <string name="vip_manage_button">نشط</string>
+    <string name="vip_sheet_title">OS Launcher VIP</string>
+    <string name="vip_sheet_subtitle">ادفع مرة واحدة وافتح جميع ميزات التخصيص الاحترافية للأبد. بدون اشتراكات.</string>
+    <string name="vip_one_time_pill">شراء لمرة واحدة</string>
+    <string name="vip_unlocked_banner_title">تم فتح VIP مدى الحياة</string>
+    <string name="vip_unlocked_banner_desc">شكراً لك! جميع حزم الأيقونات المخصصة والزجاج والأشكال وأنماط شاشة القفل نشطة.</string>
+    <string name="vip_perk_icon_packs_title">حزم أيقونات مخصصة (.ZIP والصور)</string>
+    <string name="vip_perk_icon_packs_desc">استيراد حزم ZIP ومجموعات الصور وسمات أيقونات Play المثبتة</string>
+    <string name="vip_perk_glass_wallpapers_title">زجاج سائل فاخر وخلفيات</string>
+    <string name="vip_perk_glass_wallpapers_desc">افتح الزجاج السائل الداكن والمصنفر وأيقونات الزجاج السائل وخلفيات الصور المخصصة</string>
+    <string name="vip_perk_shapes_artwork_title">أشكال احترافية وصور تطبيقات مخصصة</string>
+    <string name="vip_perk_shapes_artwork_desc">افتح أشكال الجوهرة والقطرة والورقة مع صور مخصصة لكل تطبيق</string>
+    <string name="vip_perk_lock_screen_title">استوديو شاشة القفل ورمز الدخول</string>
+    <string name="vip_perk_lock_screen_desc">ساعات تحريرية وزجاجية وألوان مخصصة وقفل برمز من 4 أرقام</string>
+    <string name="vip_buy_button_fmt">شراء VIP مدى الحياة · %1$s</string>
+    <string name="vip_buy_button_generic">شراء VIP مدى الحياة</string>
+    <string name="vip_restore_button">استعادة المشتريات</string>
+    <string name="vip_retry_store_button">إعادة الاتصال بالمتجر</string>
+    <string name="vip_store_loading">جاري الاتصال بمتجر Google Play...</string>
+    <string name="vip_billing_unavailable">فوترة Google Play غير متاحة على هذا الجهاز. قم بالتثبيت من Google Play للشراء أو الاستعادة.</string>
+    <string name="vip_product_not_configured">المنتج لمرة واحدة \"os_launcher_vip_lifetime\" بانتظار التفعيل في Play Console.</string>
+    <string name="vip_billing_error">تعذر إتمام طلب متجر Play. يرجى المحاولة مرة أخرى.</string>
+    <string name="vip_billing_connecting">جاري الاتصال بـ Google Play...</string>
+    <string name="vip_purchase_cancelled">تم إلغاء الشراء</string>
+    <string name="vip_purchase_pending">عملية الشراء بانتظار الموافقة في Google Play</string>
+    <string name="vip_unlocked_toast">تم فتح VIP مدى الحياة!</string>
+    <string name="vip_no_purchases_found">لم يتم العثور على شراء VIP سابق في حساب Google هذا</string>
+    <string name="vip_required_toast">يتطلب VIP مدى الحياة لهذه الميزة</string>
+</resources>

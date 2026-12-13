@@ -1,0 +1,6 @@
+{
+  "name": "OS Launcher",
+  "description": "A customizable iOS-inspired Android home screen launcher featuring a frosted glass dock, Dynamic Island, interactive widgets, folders, App Library, Spotlight Search, and Control Center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

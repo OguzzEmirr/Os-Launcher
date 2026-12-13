@@ -1,0 +1,410 @@
+<resources>
+    <string name="app_name">OS Launcher</string>
+
+    <!-- Common -->
+    <string name="search_placeholder">Поиск</string>
+    <string name="done_button">Готово</string>
+    <string name="cancel_button">Отмена</string>
+    <string name="save_button">Сохранить</string>
+    <string name="off_button">Выкл</string>
+    <string name="add_button">Добавить</string>
+    <string name="open_button">Открыть</string>
+    <string name="clear_button">Очистить</string>
+    <string name="default_button">По умолчанию</string>
+    <string name="reset_all_button">Сбросить всё</string>
+    <string name="delete_button">Удалить</string>
+
+    <!-- Categories -->
+    <string name="cat_social">Социальные</string>
+    <string name="cat_productivity">Работа и Финансы</string>
+    <string name="cat_entertainment">Развлечения</string>
+    <string name="cat_creativity">Творчество</string>
+    <string name="cat_utilities">Утилиты</string>
+    <string name="cat_games">Игры</string>
+    <string name="cat_information">Чтение и Новости</string>
+    <string name="cat_shopping">Покупки и Еда</string>
+    <string name="cat_other">Другое</string>
+
+    <!-- Glass Styles & Icon Finishes & Shapes -->
+    <string name="glass_clear_name">Жидкий Прозрачный</string>
+    <string name="glass_clear_short">Прозрач.</string>
+    <string name="glass_clear_sub">Прозрачный хрусталь с яркими гранями</string>
+    <string name="glass_dark_name">Жидкий Тёмный</string>
+    <string name="glass_dark_short">Тёмный</string>
+    <string name="glass_dark_sub">Дымчатый обсидиан для высокого контраста</string>
+    <string name="glass_light_name">Жидкий Матовый</string>
+    <string name="glass_light_short">Матовый</string>
+    <string name="glass_light_sub">Светлое жемчужное матовое стекло</string>
+
+    <string name="icon_finish_vivid">Яркий iOS</string>
+    <string name="icon_finish_liquid">Жидкое стекло</string>
+
+    <string name="shape_squircle">Сквиркл</string>
+    <string name="shape_circle">Круг</string>
+    <string name="shape_rounded">Закругл.</string>
+    <string name="shape_gem">Кристалл</string>
+    <string name="shape_teardrop">Капля</string>
+    <string name="shape_leaf">Лист</string>
+    <string name="shape_global_fmt">Общая (%1$s)</string>
+
+    <!-- Widgets -->
+    <string name="widget_weather_name">Часы и статус Cupertino</string>
+    <string name="widget_weather_desc">Время, дата, батарея и режим Фокуса</string>
+    <string name="widget_media_name">Сейчас играет</string>
+    <string name="widget_media_desc">Управление музыкой с главного экрана</string>
+    <string name="widget_calendar_name">Календарь</string>
+    <string name="widget_calendar_desc">Текущий день, дата и вид месяца</string>
+    <string name="widget_battery_name">Батарея</string>
+    <string name="widget_battery_desc">Кольцо заряда и статус питания</string>
+    <string name="widget_storage_name">Память устройства</string>
+    <string name="widget_storage_desc">Внутренняя память и свободное место</string>
+    <string name="widget_photos_name">Случайные фото</string>
+    <string name="widget_photos_desc">Галерея изображений на главном экране</string>
+    <string name="widget_notes_name">Быстрые заметки</string>
+    <string name="widget_notes_desc">Интерактивный список прямо на рабочем столе</string>
+
+    <!-- Wallpapers -->
+    <string name="wallpaper_aurora">Шёлковые волны</string>
+    <string name="wallpaper_sunset">Золотые дюны</string>
+    <string name="wallpaper_emerald">Альпийское сияние</string>
+    <string name="wallpaper_titanium">Космический титан</string>
+    <string name="wallpaper_custom">Свои</string>
+    <string name="home_wallpaper_cd">Обои рабочего стола</string>
+    <string name="lock_wallpaper_cd">Обои экрана блокировки</string>
+
+    <!-- Lock Clock & Notifications Modes -->
+    <string name="clock_style_classic">Классика</string>
+    <string name="clock_style_editorial">Журнальный</string>
+    <string name="clock_style_rounded">Округлый</string>
+    <string name="clock_style_liquid">Жидкое стекло</string>
+    <string name="clock_tint_crystal">Хрусталь</string>
+    <string name="clock_tint_sky">Небо</string>
+    <string name="clock_tint_gold">Золото</string>
+    <string name="clock_tint_aurora">Сияние</string>
+    <string name="clock_tint_rose">Роза</string>
+    <string name="notif_mode_stack">Стопка</string>
+    <string name="notif_mode_list">Список</string>
+    <string name="notif_mode_count">Счётчик</string>
+
+    <!-- Built-in iOS Icons -->
+    <string name="ios_icon_safari">Safari</string>
+    <string name="ios_icon_app_store">App Store</string>
+    <string name="ios_icon_phone">Телефон</string>
+    <string name="ios_icon_messages">Сообщения</string>
+    <string name="ios_icon_contacts">Контакты</string>
+    <string name="ios_icon_camera">Камера</string>
+    <string name="ios_icon_photos">Фото</string>
+    <string name="ios_icon_mail">Почта</string>
+    <string name="ios_icon_maps">Карты</string>
+    <string name="ios_icon_calendar">Календарь</string>
+    <string name="ios_icon_clock">Часы</string>
+    <string name="ios_icon_notes">Заметки</string>
+    <string name="ios_icon_files">Файлы</string>
+    <string name="ios_icon_calculator">Калькулятор</string>
+    <string name="ios_icon_settings">Настройки</string>
+    <string name="ios_icon_music">Музыка</string>
+    <string name="ios_icon_voice_memos">Диктофон</string>
+    <string name="ios_icon_tv">ТВ</string>
+    <string name="ios_icon_weather">Погода</string>
+    <string name="ios_icon_health">Здоровье</string>
+    <string name="ios_icon_translate">Переводчик</string>
+    <string name="ios_icon_native">Системная</string>
+
+    <!-- Default Layout & Notes -->
+    <string name="default_quick_note_1">Удерживайте иконку, чтобы изменить имя, форму или вид</string>
+    <string name="default_quick_note_2">Смахните вниз для Spotlight и калькулятора</string>
+    <string name="default_quick_note_3">Смахните вправо для Библиотеки приложений</string>
+    <string name="default_folder_utilities">Утилиты</string>
+    <string name="default_folder_title">Папка</string>
+
+    <!-- Home Screen, Dock & Island -->
+    <string name="spotlight_search_cd">Поиск Spotlight</string>
+    <string name="app_library_page_cd">Библиотека приложений</string>
+    <string name="dock_empty_hint">Удерживайте приложение, чтобы закрепить в Dock</string>
+    <string name="os_settings_label">Настройки OS</string>
+    <string name="remove_item_cd">Удалить %1$s</string>
+    <string name="remove_folder_cd">Удалить папку</string>
+    <string name="remove_widget_cd">Удалить %1$s</string>
+    <string name="add_widget_short">Виджет</string>
+    <string name="add_widget_button">Добавить виджет</string>
+    <string name="open_control_center_cd">Открыть Пункт управления</string>
+    <string name="battery_percent_cd">Заряд %1$d%%</string>
+    <string name="active_timer_cd">Активный таймер</string>
+    <string name="focus_active_cd">Фокус активен</string>
+    <string name="focus_label">Фокус</string>
+    <string name="charging_label">Зарядка</string>
+    <string name="quick_timer_title">Быстрый таймер</string>
+    <string name="dynamic_island_title">Dynamic Island</string>
+    <string name="date_battery_fmt">%1$s · %2$d%% Батарея</string>
+    <string name="stop_timer_cd">Остановить таймер</string>
+    <string name="lock_screen_title">Экран блокировки</string>
+    <string name="media_playback_title">Медиаплеер</string>
+    <string name="timer_1m_label">Таймер 1м</string>
+    <string name="torch_label">Фонарик</string>
+    <string name="setup_label">Настройки</string>
+
+    <!-- Control Center -->
+    <string name="control_center_title">Пункт управления</string>
+    <string name="battery_status_fmt">%1$d%% Батарея</string>
+    <string name="battery_charging_suffix"> · Зарядка</string>
+    <string name="close_control_center_cd">Закрыть Пункт управления</string>
+    <string name="wifi_label">Wi-Fi</string>
+    <string name="bluetooth_label">Bluetooth</string>
+    <string name="system_label">Система</string>
+    <string name="launcher_label">Лаунчер</string>
+    <string name="media_playing_status">Играет</string>
+    <string name="media_paused_status">Пауза</string>
+    <string name="previous_cd">Назад</string>
+    <string name="play_pause_cd">Воспроизведение или Пауза</string>
+    <string name="next_cd">Вперёд</string>
+    <string name="display_brightness_cd">Яркость экрана</string>
+    <string name="media_volume_cd">Громкость медиа</string>
+    <string name="focus_mode_cd">Режим Фокус</string>
+    <string name="focus_active_state">Вкл</string>
+    <string name="focus_off_state">Выкл</string>
+    <string name="liquid_glass_wallpapers">Жидкое стекло и обои</string>
+    <string name="wallpapers_launcher_settings_cd">Обои и настройки лаунчера</string>
+
+    <!-- Spotlight Search -->
+    <string name="spotlight_hint">Поиск приложений, расчётов (24*7) или в сети</string>
+    <string name="spotlight_suggested_apps">РЕКОМЕНДУЕМЫЕ</string>
+    <string name="spotlight_calc_cd">Результат вычисления</string>
+    <string name="spotlight_search_web_fmt">Найти \"%1$s\" в сети</string>
+    <string name="spotlight_search_web_cd">Поиск в сети</string>
+
+    <!-- App Library -->
+    <string name="app_library_title">Библиотека</string>
+    <string name="app_library_search_hint">Библиотека приложений</string>
+    <string name="search_app_library_cd">Поиск в библиотеке</string>
+    <string name="clear_search_cd">Очистить поиск</string>
+    <string name="show_category_folders_cd">Показать папки категорий</string>
+    <string name="show_alpha_list_cd">Показать алфавитный список</string>
+    <string name="category_count_fmt">%1$s (%2$d)</string>
+
+    <!-- Folder & Context Menu -->
+    <string name="folder_hint">Нажмите на заголовок, чтобы переименовать · Удерживайте иконку, чтобы убрать</string>
+    <string name="edit_home_screen">Изменить экран</string>
+    <string name="customize_app_icon">Изменить иконку и имя</string>
+    <string name="move_earlier">Сдвинуть влево</string>
+    <string name="move_later">Сдвинуть вправо</string>
+    <string name="move_to_dock">В панель Dock</string>
+    <string name="create_folder">В новую папку</string>
+    <string name="add_to_folder_fmt">Добавить в \"%1$s\"</string>
+    <string name="move_to_page_fmt">На страницу %1$d</string>
+    <string name="app_info">О приложении</string>
+    <string name="remove_from_home">Убрать с экрана</string>
+    <string name="uninstall_app">Удалить приложение</string>
+    <string name="move_to_home_screen">На главный экран</string>
+    <string name="remove_from_dock">Убрать из Dock</string>
+    <string name="add_to_home_screen">На главный экран</string>
+    <string name="pin_to_dock">Закрепить в Dock</string>
+    <string name="remove_folder_menu">Удалить папку</string>
+    <string name="remove_widget_menu">Убрать виджет</string>
+
+    <!-- Widget Gallery & Widgets -->
+    <string name="widgets_title">Виджеты</string>
+    <string name="widgets_subtitle">Нажмите на виджет, чтобы добавить его на текущую страницу.</string>
+    <string name="add_widget_cd_fmt">Добавить %1$s</string>
+    <string name="focus_on_pill">Фокус вкл.</string>
+    <string name="tap_focus_pill">Фокус</string>
+    <string name="wifi_connected_label">Wi-Fi подключён</string>
+    <string name="offline_label">Нет сети</string>
+    <string name="media_controls_title">Управление медиа</string>
+    <string name="media_controls_hint">Нажмите для паузы, воспроизведения или переключения</string>
+    <string name="memories_tag">ВОСПОМИНАНИЯ</string>
+    <string name="device_power_label">Питание</string>
+    <string name="storage_free_fmt">%1$.1f ГБ свободно</string>
+    <string name="storage_used_total_fmt">Занято %1$.1f / %2$.0f ГБ</string>
+    <string name="notes_widget_title">Заметки</string>
+    <string name="notes_pending_fmt">Осталось %1$d</string>
+    <string name="toggle_note_cd">Отметить заметку</string>
+    <string name="delete_note_cd">Удалить заметку</string>
+    <string name="notes_placeholder">Быстрое напоминание...</string>
+    <string name="save_reminder_cd">Сохранить напоминание</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">Настройки OS Launcher</string>
+    <string name="wallpaper_settings">Обои и настройки</string>
+    <string name="active_default_launcher">Основной лаунчер активен</string>
+    <string name="set_default_launcher">Сделать основным лаунчером</string>
+    <string name="active_default_launcher_sub">Кнопка «Домой» возвращает сюда</string>
+    <string name="set_default_launcher_sub">Нажмите, чтобы выбрать OS Launcher по умолчанию</string>
+    <string name="lock_screen_face_id_title">Экран блокировки и Face ID</string>
+    <string name="lock_now_button">Заблокировать</string>
+    <string name="show_lock_screen_launch">Экран блокировки при запуске</string>
+    <string name="show_lock_screen_launch_sub">Запускать с экраном iOS и анимацией Face ID</string>
+    <string name="lock_screen_widgets">Виджеты блокировки</string>
+    <string name="lock_screen_widgets_sub">Батарея, память, таймер и Фокус под часами</string>
+    <string name="clock_font_style">Шрифт часов</string>
+    <string name="optional_passcode_label">4-значный код (необяз.)</string>
+    <string name="icon_packs_title">Наборы иконок</string>
+    <string name="icon_packs_shapes_title">Наборы иконок и формы</string>
+    <string name="import_zip_pack">Импорт .ZIP</string>
+    <string name="import_images_pack">Импорт фото</string>
+    <string name="builtin_ios_pack">Встроенный набор iOS</string>
+    <string name="system_android_icons">Системные иконки Android</string>
+    <string name="default_icon_set_sub">Стандартный набор лаунчера</string>
+    <string name="pack_zip_fmt">ZIP-набор · %1$d иконок</string>
+    <string name="pack_images_fmt">Набор фото · %1$d иконок</string>
+    <string name="pack_installed_fmt">Тема · %1$d иконок</string>
+    <string name="active_pack_cd">Активный набор</string>
+    <string name="delete_pack_cd">Удалить набор</string>
+    <string name="global_icon_shape">Общая форма иконок</string>
+    <string name="tap_app_customize_hint">Нажмите на приложение для настройки иконки, формы или имени</string>
+    <string name="phone_storage_title">Память телефона</string>
+    <string name="storage_detail_fmt">Занято %1$.1f ГБ из %2$.1f ГБ · Лаунчер %3$.1f МБ (Кэш %4$.1f МБ)</string>
+    <string name="clear_cache_button">Очистить кэш</string>
+    <string name="free_up_space">Освободить место</string>
+    <string name="wallpapers_title">Обои</string>
+    <string name="choose_photo">Выбрать фото</string>
+    <string name="liquid_glass_material">Материал Жидкое стекло</string>
+    <string name="icon_finish_title">Стиль иконок</string>
+    <string name="ios_icon_pack_title">Набор иконок iOS</string>
+    <string name="ios_icon_pack_sub">Safari, App Store, Почта, Фото, Сообщения и др.</string>
+    <string name="ios_app_names_title">Названия iOS</string>
+    <string name="ios_app_names_sub">Показывать Safari, App Store, Фото вместо названий Android</string>
+    <string name="show_app_labels_title">Подписи иконок</string>
+    <string name="show_app_labels_sub">Показывать названия под иконками</string>
+    <string name="home_grid_density">Плотность сетки</string>
+    <string name="icons_per_row_fmt">%1$d иконок в ряду</string>
+    <string name="grid_cols_fmt">%1$dx</string>
+    <string name="edit_home_button">Изм. экран</string>
+    <string name="reset_home_layout">Сбросить рабочий стол</string>
+
+    <!-- App Customize Sheet -->
+    <string name="customize_app_title">Настроить приложение</string>
+    <string name="shape_label_fmt">Форма: %1$s</string>
+    <string name="app_name_label">Название приложения</string>
+    <string name="icon_shape_label">Форма иконки</string>
+    <string name="icon_artwork_label">Изображение иконки</string>
+    <string name="default_icon_button">По умолчанию</string>
+    <string name="assign_builtin_ios_icon">Выбрать встроенную иконку iOS</string>
+    <string name="pick_from_custom_packs">Выбрать из своих наборов</string>
+    <string name="pack_count_fmt">%1$s (%2$d)</string>
+
+    <!-- Lock Screen & Face ID & Notifications -->
+    <string name="swipe_up_to_unlock">Смахните вверх или нажмите для разблокировки</string>
+    <string name="face_id_scanning">Face ID</string>
+    <string name="face_id_scanning_dots">Сканирование Face ID...</string>
+    <string name="face_id_unlocked">Разблокировано</string>
+    <string name="lock_screen_torch">Фонарик</string>
+    <string name="lock_screen_camera">Камера</string>
+    <string name="lock_screen_clear_notifications">Очистить</string>
+    <string name="lock_screen_add_reminder">Напоминание</string>
+    <string name="lock_screen_customize">Настроить</string>
+    <string name="customize_lock_screen_title">Экран блокировки</string>
+    <string name="wallpaper_short">Обои</string>
+    <string name="lock_note_pill">Заметка</string>
+    <string name="enter_passcode">Введите код</string>
+    <string name="os_mobile_label">OS Mobile</string>
+    <string name="padlock_locked_cd">Заблокировано, нажмите для Face ID</string>
+    <string name="free_storage_short_fmt">%1$.0fГ своб.</string>
+    <string name="quick_timer_cd">Быстрый таймер</string>
+    <string name="toggle_focus_cd">Переключить Фокус</string>
+    <string name="no_notifications_empty">Нет уведомлений · + Напоминание</string>
+    <string name="notif_count_one">1 уведомление</string>
+    <string name="notif_count_many_fmt">%1$d уведомлений</string>
+    <string name="notif_more_fmt">ещё %1$d</string>
+    <string name="notification_center_title">Центр уведомлений</string>
+    <string name="reminder_chip">Напоминание</string>
+    <string name="collapse_stack_cd">Свернуть стопку</string>
+    <string name="dismiss_notification_cd">Закрыть уведомление</string>
+    <string name="system_media_active">Системное аудио</string>
+    <string name="new_lock_reminder_title">Новое напоминание</string>
+    <string name="reminder_title_label">Заголовок</string>
+    <string name="reminder_title_hint">напр. Перезвонить или проверить</string>
+    <string name="reminder_details_label">Подробности</string>
+    <string name="reminder_details_hint">Дополнительная заметка</string>
+    <string name="post_status_bar_title">Также в строку состояния Android</string>
+    <string name="post_status_bar_granted_sub">Создаёт реальное системное уведомление</string>
+    <string name="post_status_bar_perm_sub">Запрашивает разрешение при включении</string>
+    <string name="notif_channel_name">Напоминания экрана блокировки</string>
+    <string name="notif_channel_desc">Напоминания и уведомления OS Launcher</string>
+    <string name="notif_reminder_default_title">Напоминание</string>
+    <string name="notif_reminder_default_body">Нажмите, чтобы открыть рабочий стол</string>
+    <string name="notif_app_reminders">Напоминания</string>
+    <string name="notif_app_clock">Часы</string>
+    <string name="notif_timer_running">Таймер запущен</string>
+    <string name="notif_timer_remaining_fmt">Осталось %1$s</string>
+    <string name="notif_time_now">сейчас</string>
+    <string name="notif_app_focus">Фокус</string>
+    <string name="notif_focus_on">Режим Фокус включён</string>
+    <string name="notif_focus_body">Минималистичный режим активен на экранах.</string>
+    <string name="notif_active_label">Активно</string>
+    <string name="notif_app_battery">Батарея</string>
+    <string name="notif_charging_fmt">Зарядка · %1$d%%</string>
+    <string name="notif_battery_full">Батарея полностью заряжена.</string>
+    <string name="notif_battery_connected">Устройство подключено к сети.</string>
+    <string name="notif_low_battery_fmt">Низкий заряд · %1$d%%</string>
+    <string name="notif_low_battery_body">Включите Фокус или подключите зарядное устройство.</string>
+    <string name="notif_quick_note_title">Быстрая заметка</string>
+    <string name="notif_today_label">Сегодня</string>
+    <string name="notif_system_label">Система</string>
+    <string name="notif_storage_avail_fmt">%1$.1f ГБ доступно</string>
+    <string name="notif_storage_used_fmt">Занято %1$.1f ГБ из %2$.1f ГБ · Нажмите</string>
+    <string name="notif_setup_label">Настройка</string>
+    <string name="notif_default_launcher_title">Сделать основным лаунчером</string>
+    <string name="notif_default_launcher_body">Разблокируйте и нажмите для автозапуска OS Launcher.</string>
+
+    <!-- ViewModel Toasts & Pack Names -->
+    <string name="toast_unable_open_app">Не удалось открыть приложение</string>
+    <string name="toast_importing_pack">Импорт набора иконок...</string>
+    <string name="toast_imported_pack_fmt">Импортирован \"%1$s\" (%2$d иконок)</string>
+    <string name="toast_no_png_in_zip">В ZIP не найдено иконок PNG/WEBP</string>
+    <string name="toast_added_images_fmt">Добавлено %1$d иконок в %2$s</string>
+    <string name="toast_unable_import_images">Не удалось импортировать изображения</string>
+    <string name="toast_applied_pack_fmt">Применён \"%1$s\"</string>
+    <string name="toast_using_default_icons">Используются стандартные / iOS иконки</string>
+    <string name="toast_removed_pack_fmt">Удалён \"%1$s\"</string>
+    <string name="toast_custom_icon_applied">Своя иконка применена</string>
+    <string name="toast_could_not_load_image">Не удалось загрузить изображение</string>
+    <string name="toast_restored_default_icon">Стандартная иконка и имя восстановлены</string>
+    <string name="toast_cleared_cache_fmt">Очищено %1$.1f МБ кэша</string>
+    <string name="toast_cache_clean">Кэш лаунчера уже чист</string>
+    <string name="toast_added_home">Добавлено на главный экран</string>
+    <string name="toast_already_on_page">Уже на этой странице</string>
+    <string name="toast_already_in_dock">Уже в панели Dock</string>
+    <string name="toast_home_reset">Рабочий стол сброшен</string>
+    <string name="toast_flashlight_unavailable">Фонарик недоступен на устройстве</string>
+    <string name="toast_timer_finished">Таймер завершён</string>
+    <string name="toast_camera_unavailable">Камера недоступна</string>
+    <string name="toast_reminder_added">Напоминание добавлено</string>
+    <string name="custom_pack_default_name_fmt">Набор %1$d</string>
+    <string name="imported_icon_pack_fallback">Импортированный набор</string>
+
+    <!-- VIP Lifetime One-Time Purchase -->
+    <string name="vip_badge">VIP</string>
+    <string name="vip_lifetime_badge">VIP НАВСЕГДА</string>
+    <string name="vip_card_title">OS Launcher VIP</string>
+    <string name="vip_card_subtitle_locked">Откройте наборы иконок, премиум-стекло, формы и студию блокировки</string>
+    <string name="vip_card_subtitle_unlocked">VIP навсегда активен · Все Pro-наборы, стили и формы открыты</string>
+    <string name="vip_upgrade_button">Открыть</string>
+    <string name="vip_manage_button">Активен</string>
+    <string name="vip_sheet_title">OS Launcher VIP</string>
+    <string name="vip_sheet_subtitle">Единоразовая оплата открывает все Pro-функции навсегда. Без подписок.</string>
+    <string name="vip_one_time_pill">РАЗОВАЯ ПОКУПКА</string>
+    <string name="vip_unlocked_banner_title">VIP навсегда разблокирован</string>
+    <string name="vip_unlocked_banner_desc">Спасибо! Все наборы иконок, стили стекла, формы и экраны активны.</string>
+    <string name="vip_perk_icon_packs_title">Свои наборы иконок (.ZIP и фото)</string>
+    <string name="vip_perk_icon_packs_desc">Импорт ZIP-архивов, фото и тем иконок из Play</string>
+    <string name="vip_perk_glass_wallpapers_title">Люкс Жидкое стекло и обои</string>
+    <string name="vip_perk_glass_wallpapers_desc">Откройте Тёмное и Матовое стекло, стеклянные иконки и свои фото</string>
+    <string name="vip_perk_shapes_artwork_title">Pro-формы и свои иконки</string>
+    <string name="vip_perk_shapes_artwork_desc">Откройте Кристалл, Каплю и Лист, а также своё изображение на иконку</string>
+    <string name="vip_perk_lock_screen_title">Pro-студия блокировки и код-пароль</string>
+    <string name="vip_perk_lock_screen_desc">Шрифты Журнальный и Жидкое стекло, оттенки и 4-значный пароль</string>
+    <string name="vip_buy_button_fmt">Купить VIP навсегда · %1$s</string>
+    <string name="vip_buy_button_generic">Купить VIP навсегда</string>
+    <string name="vip_restore_button">Восстановить покупку</string>
+    <string name="vip_retry_store_button">Повторить подключение</string>
+    <string name="vip_store_loading">Подключение к Google Play Store...</string>
+    <string name="vip_billing_unavailable">Google Play Billing недоступен. Установите приложение из Google Play для покупки или восстановления VIP.</string>
+    <string name="vip_product_not_configured">Разовый товар \"os_launcher_vip_lifetime\" ожидает активации в Play Console.</string>
+    <string name="vip_billing_error">Не удалось выполнить запрос Play Store. Попробуйте снова.</string>
+    <string name="vip_billing_connecting">Подключение к Google Play...</string>
+    <string name="vip_purchase_cancelled">Покупка отменена</string>
+    <string name="vip_purchase_pending">Покупка ожидает подтверждения Google Play</string>
+    <string name="vip_unlocked_toast">VIP навсегда разблокирован!</string>
+    <string name="vip_no_purchases_found">Предыдущих VIP-покупок на этом аккаунте Google не найдено</string>
+    <string name="vip_required_toast">Для этой функции требуется VIP навсегда</string>
+</resources>

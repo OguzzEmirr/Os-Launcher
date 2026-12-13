@@ -1,0 +1,410 @@
+<resources>
+    <string name="app_name">OS Launcher</string>
+
+    <!-- Common -->
+    <string name="search_placeholder">검색</string>
+    <string name="done_button">완료</string>
+    <string name="cancel_button">취소</string>
+    <string name="save_button">저장</string>
+    <string name="off_button">끔</string>
+    <string name="add_button">추가</string>
+    <string name="open_button">열기</string>
+    <string name="clear_button">지우기</string>
+    <string name="default_button">기본값</string>
+    <string name="reset_all_button">모두 재설정</string>
+    <string name="delete_button">삭제</string>
+
+    <!-- Categories -->
+    <string name="cat_social">소셜</string>
+    <string name="cat_productivity">생산성 및 금융</string>
+    <string name="cat_entertainment">엔터테인먼트</string>
+    <string name="cat_creativity">크리에이티브</string>
+    <string name="cat_utilities">유틸리티</string>
+    <string name="cat_games">게임</string>
+    <string name="cat_information">정보 및 도서</string>
+    <string name="cat_shopping">쇼핑 및 음식</string>
+    <string name="cat_other">기타</string>
+
+    <!-- Glass Styles & Icon Finishes & Shapes -->
+    <string name="glass_clear_name">리퀴드 클리어</string>
+    <string name="glass_clear_short">클리어</string>
+    <string name="glass_clear_sub">밝은 반사 테두리가 있는 반투명 크리스탈 유리</string>
+    <string name="glass_dark_name">리퀴드 다크</string>
+    <string name="glass_dark_short">다크</string>
+    <string name="glass_dark_sub">높은 대비감을 주는 깊은 스모크 흑요석 유리</string>
+    <string name="glass_light_name">리퀴드 프로스트</string>
+    <string name="glass_light_short">프로스트</string>
+    <string name="glass_light_sub">밝고 은은한 반투명 펄 유리</string>
+
+    <string name="icon_finish_vivid">선명한 iOS</string>
+    <string name="icon_finish_liquid">리퀴드 글래스</string>
+
+    <string name="shape_squircle">스쿼클</string>
+    <string name="shape_circle">원형</string>
+    <string name="shape_rounded">둥근 사각형</string>
+    <string name="shape_gem">보석</string>
+    <string name="shape_teardrop">물방울</string>
+    <string name="shape_leaf">나뭇잎</string>
+    <string name="shape_global_fmt">전체 (%1$s)</string>
+
+    <!-- Widgets -->
+    <string name="widget_weather_name">시계 및 상태</string>
+    <string name="widget_weather_desc">실시간 시간, 날짜, 배터리 및 집중 모드</string>
+    <string name="widget_media_name">지금 재생 중</string>
+    <string name="widget_media_desc">홈 화면에서 바로 시스템 음악 재생 제어</string>
+    <string name="widget_calendar_name">캘린더</string>
+    <string name="widget_calendar_desc">오늘 요일, 날짜 및 월간 보기</string>
+    <string name="widget_battery_name">배터리</string>
+    <string name="widget_battery_desc">실시간 기기 배터리 링 및 충전 상태</string>
+    <string name="widget_storage_name">기기 저장 공간</string>
+    <string name="widget_storage_desc">내부 저장 용량 및 여유 공간</string>
+    <string name="widget_photos_name">사진 셔플</string>
+    <string name="widget_photos_desc">홈 화면의 엄선된 아트워크 갤러리 카드</string>
+    <string name="widget_notes_name">빠른 메모</string>
+    <string name="widget_notes_desc">홈 화면에서 바로 쓰는 대화형 체크리스트</string>
+
+    <!-- Wallpapers -->
+    <string name="wallpaper_aurora">실크 웨이브</string>
+    <string name="wallpaper_sunset">골든 듄</string>
+    <string name="wallpaper_emerald">알파인 오로라</string>
+    <string name="wallpaper_titanium">스페이스 티타늄</string>
+    <string name="wallpaper_custom">사용자 지정</string>
+    <string name="home_wallpaper_cd">홈 화면 배경화면</string>
+    <string name="lock_wallpaper_cd">잠금 화면 배경화면</string>
+
+    <!-- Lock Clock & Notifications Modes -->
+    <string name="clock_style_classic">클래식</string>
+    <string name="clock_style_editorial">에디토리얼</string>
+    <string name="clock_style_rounded">라운드</string>
+    <string name="clock_style_liquid">리퀴드 글래스</string>
+    <string name="clock_tint_crystal">크리스탈</string>
+    <string name="clock_tint_sky">스카이</string>
+    <string name="clock_tint_gold">골드</string>
+    <string name="clock_tint_aurora">오로라</string>
+    <string name="clock_tint_rose">로즈</string>
+    <string name="notif_mode_stack">스택</string>
+    <string name="notif_mode_list">목록</string>
+    <string name="notif_mode_count">개수</string>
+
+    <!-- Built-in iOS Icons -->
+    <string name="ios_icon_safari">Safari</string>
+    <string name="ios_icon_app_store">App Store</string>
+    <string name="ios_icon_phone">전화</string>
+    <string name="ios_icon_messages">메시지</string>
+    <string name="ios_icon_contacts">연락처</string>
+    <string name="ios_icon_camera">카메라</string>
+    <string name="ios_icon_photos">사진</string>
+    <string name="ios_icon_mail">Mail</string>
+    <string name="ios_icon_maps">지도</string>
+    <string name="ios_icon_calendar">캘린더</string>
+    <string name="ios_icon_clock">시계</string>
+    <string name="ios_icon_notes">메모</string>
+    <string name="ios_icon_files">파일</string>
+    <string name="ios_icon_calculator">계산기</string>
+    <string name="ios_icon_settings">설정</string>
+    <string name="ios_icon_music">음악</string>
+    <string name="ios_icon_voice_memos">음성 메모</string>
+    <string name="ios_icon_tv">TV</string>
+    <string name="ios_icon_weather">날씨</string>
+    <string name="ios_icon_health">건강</string>
+    <string name="ios_icon_translate">번역</string>
+    <string name="ios_icon_native">기본</string>
+
+    <!-- Default Layout & Notes -->
+    <string name="default_quick_note_1">아이콘을 길게 눌러 이름, 모양 또는 아이콘 변경</string>
+    <string name="default_quick_note_2">아래로 쓸어내려 Spotlight 검색 및 계산기 열기</string>
+    <string name="default_quick_note_3">오른쪽으로 쓸어넘겨 앱 보관함 보기</string>
+    <string name="default_folder_utilities">유틸리티</string>
+    <string name="default_folder_title">폴더</string>
+
+    <!-- Home Screen, Dock & Island -->
+    <string name="spotlight_search_cd">Spotlight 검색</string>
+    <string name="app_library_page_cd">앱 보관함 페이지</string>
+    <string name="dock_empty_hint">앱을 길게 눌러 Dock에 고정</string>
+    <string name="os_settings_label">OS 설정</string>
+    <string name="remove_item_cd">%1$s 제거</string>
+    <string name="remove_folder_cd">폴더 제거</string>
+    <string name="remove_widget_cd">%1$s 제거</string>
+    <string name="add_widget_short">위젯</string>
+    <string name="add_widget_button">위젯 추가</string>
+    <string name="open_control_center_cd">제어 센터 열기</string>
+    <string name="battery_percent_cd">배터리 %1$d%%</string>
+    <string name="active_timer_cd">실행 중인 타이머</string>
+    <string name="focus_active_cd">집중 모드 켜짐</string>
+    <string name="focus_label">집중</string>
+    <string name="charging_label">충전 중</string>
+    <string name="quick_timer_title">빠른 타이머</string>
+    <string name="dynamic_island_title">Dynamic Island</string>
+    <string name="date_battery_fmt">%1$s · 배터리 %2$d%%</string>
+    <string name="stop_timer_cd">타이머 정지</string>
+    <string name="lock_screen_title">잠금 화면</string>
+    <string name="media_playback_title">미디어 재생</string>
+    <string name="timer_1m_label">1분 타이머</string>
+    <string name="torch_label">손전등</string>
+    <string name="setup_label">설정</string>
+
+    <!-- Control Center -->
+    <string name="control_center_title">제어 센터</string>
+    <string name="battery_status_fmt">배터리 %1$d%%</string>
+    <string name="battery_charging_suffix"> · 충전 중</string>
+    <string name="close_control_center_cd">제어 센터 닫기</string>
+    <string name="wifi_label">Wi-Fi</string>
+    <string name="bluetooth_label">Bluetooth</string>
+    <string name="system_label">시스템</string>
+    <string name="launcher_label">런처</string>
+    <string name="media_playing_status">재생 중</string>
+    <string name="media_paused_status">일시 정지됨</string>
+    <string name="previous_cd">이전</string>
+    <string name="play_pause_cd">재생 또는 일시 정지</string>
+    <string name="next_cd">다음</string>
+    <string name="display_brightness_cd">화면 밝기</string>
+    <string name="media_volume_cd">미디어 음량</string>
+    <string name="focus_mode_cd">집중 모드</string>
+    <string name="focus_active_state">켜짐</string>
+    <string name="focus_off_state">꺼짐</string>
+    <string name="liquid_glass_wallpapers">리퀴드 글래스 및 배경화면</string>
+    <string name="wallpapers_launcher_settings_cd">배경화면 및 런처 설정</string>
+
+    <!-- Spotlight Search -->
+    <string name="spotlight_hint">앱, 계산(24*7) 또는 웹 검색</string>
+    <string name="spotlight_suggested_apps">추천 앱</string>
+    <string name="spotlight_calc_cd">계산기 결과</string>
+    <string name="spotlight_search_web_fmt">\"%1$s\" 웹 검색</string>
+    <string name="spotlight_search_web_cd">웹 검색</string>
+
+    <!-- App Library -->
+    <string name="app_library_title">앱 보관함</string>
+    <string name="app_library_search_hint">앱 보관함</string>
+    <string name="search_app_library_cd">앱 보관함 검색</string>
+    <string name="clear_search_cd">검색 지우기</string>
+    <string name="show_category_folders_cd">카테고리 폴더 보기</string>
+    <string name="show_alpha_list_cd">가나다순 목록 보기</string>
+    <string name="category_count_fmt">%1$s (%2$d)</string>
+
+    <!-- Folder & Context Menu -->
+    <string name="folder_hint">제목을 탭하여 이름 변경 · 길게 눌러 밖으로 꺼내기</string>
+    <string name="edit_home_screen">홈 화면 편집</string>
+    <string name="customize_app_icon">아이콘 및 이름 사용자 지정</string>
+    <string name="move_earlier">앞으로 이동</string>
+    <string name="move_later">뒤로 이동</string>
+    <string name="move_to_dock">Dock으로 이동</string>
+    <string name="create_folder">새 폴더로 이동</string>
+    <string name="add_to_folder_fmt">\"%1$s\"에 추가</string>
+    <string name="move_to_page_fmt">%1$d페이지로 이동</string>
+    <string name="app_info">앱 정보</string>
+    <string name="remove_from_home">홈 화면에서 제거</string>
+    <string name="uninstall_app">삭제</string>
+    <string name="move_to_home_screen">홈 화면으로 이동</string>
+    <string name="remove_from_dock">Dock에서 제거</string>
+    <string name="add_to_home_screen">홈 화면에 추가</string>
+    <string name="pin_to_dock">Dock에 고정</string>
+    <string name="remove_folder_menu">폴더 제거</string>
+    <string name="remove_widget_menu">위젯 제거</string>
+
+    <!-- Widget Gallery & Widgets -->
+    <string name="widgets_title">위젯</string>
+    <string name="widgets_subtitle">위젯을 탭하여 현재 홈 화면 페이지에 추가하세요.</string>
+    <string name="add_widget_cd_fmt">%1$s 추가</string>
+    <string name="focus_on_pill">집중 켜짐</string>
+    <string name="tap_focus_pill">집중 모드</string>
+    <string name="wifi_connected_label">Wi-Fi 연결됨</string>
+    <string name="offline_label">오프라인</string>
+    <string name="media_controls_title">미디어 제어</string>
+    <string name="media_controls_hint">컨트롤을 탭해 재생, 일시 정지, 건너뛰기</string>
+    <string name="memories_tag">추억</string>
+    <string name="device_power_label">기기 전원</string>
+    <string name="storage_free_fmt">%1$.1f GB 여유</string>
+    <string name="storage_used_total_fmt">%1$.1f / %2$.0f GB 사용 중</string>
+    <string name="notes_widget_title">메모</string>
+    <string name="notes_pending_fmt">%1$d개 남음</string>
+    <string name="toggle_note_cd">메모 전환</string>
+    <string name="delete_note_cd">메모 삭제</string>
+    <string name="notes_placeholder">빠른 알림 추가...</string>
+    <string name="save_reminder_cd">알림 저장</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">OS Launcher 설정</string>
+    <string name="wallpaper_settings">배경화면 및 설정</string>
+    <string name="active_default_launcher">기본 홈 런처로 사용 중</string>
+    <string name="set_default_launcher">기본 홈 런처로 설정</string>
+    <string name="active_default_launcher_sub">시스템 홈 버튼을 누르면 여기로 돌아옵니다</string>
+    <string name="set_default_launcher_sub">탭하여 OS Launcher를 기본 홈 앱으로 설정</string>
+    <string name="lock_screen_face_id_title">잠금 화면 및 Face ID</string>
+    <string name="lock_now_button">지금 잠금</string>
+    <string name="show_lock_screen_launch">실행 시 잠금 화면 표시</string>
+    <string name="show_lock_screen_launch_sub">Face ID 애니메이션이 있는 iOS 잠금 화면으로 시작</string>
+    <string name="lock_screen_widgets">잠금 화면 위젯</string>
+    <string name="lock_screen_widgets_sub">시계 아래에 배터리, 저장 공간, 타이머, 집중 표시</string>
+    <string name="clock_font_style">시계 글꼴 스타일</string>
+    <string name="optional_passcode_label">선택적 4자리 암호</string>
+    <string name="icon_packs_title">사용자 지정 아이콘 팩</string>
+    <string name="icon_packs_shapes_title">사용자 지정 아이콘 팩 및 모양</string>
+    <string name="import_zip_pack">.ZIP 가져오기</string>
+    <string name="import_images_pack">이미지 가져오기</string>
+    <string name="builtin_ios_pack">기본 제공 iOS 아이콘 팩</string>
+    <string name="system_android_icons">시스템 Android 아이콘</string>
+    <string name="default_icon_set_sub">기본 런처 아이콘 세트</string>
+    <string name="pack_zip_fmt">ZIP 팩 · %1$d개 아이콘</string>
+    <string name="pack_images_fmt">이미지 팩 · %1$d개 아이콘</string>
+    <string name="pack_installed_fmt">설치된 테마 · %1$d개 아이콘</string>
+    <string name="active_pack_cd">사용 중인 팩</string>
+    <string name="delete_pack_cd">아이콘 팩 삭제</string>
+    <string name="global_icon_shape">전체 아이콘 모양</string>
+    <string name="tap_app_customize_hint">앱을 탭하여 아이콘, 모양 또는 이름을 편집하세요</string>
+    <string name="phone_storage_title">휴대전화 저장 공간</string>
+    <string name="storage_detail_fmt">%2$.1f GB 중 %1$.1f GB 사용 · 런처 데이터 %3$.1f MB (캐시 %4$.1f MB)</string>
+    <string name="clear_cache_button">캐시 지우기</string>
+    <string name="free_up_space">공간 확보</string>
+    <string name="wallpapers_title">배경화면</string>
+    <string name="choose_photo">사진 선택</string>
+    <string name="liquid_glass_material">리퀴드 글래스 재질</string>
+    <string name="icon_finish_title">아이콘 마감</string>
+    <string name="ios_icon_pack_title">iOS 아이콘 팩</string>
+    <string name="ios_icon_pack_sub">Safari, App Store, Mail, 사진, 메시지 등</string>
+    <string name="ios_app_names_title">iOS 앱 이름</string>
+    <string name="ios_app_names_sub">Android 이름 대신 Safari, App Store, 사진 표시</string>
+    <string name="show_app_labels_title">앱 이름 표시</string>
+    <string name="show_app_labels_sub">홈 화면 아이콘 아래에 앱 이름 표시</string>
+    <string name="home_grid_density">홈 격자 밀도</string>
+    <string name="icons_per_row_fmt">한 줄에 아이콘 %1$d개</string>
+    <string name="grid_cols_fmt">%1$d열</string>
+    <string name="edit_home_button">홈 편집</string>
+    <string name="reset_home_layout">홈 화면 레이아웃 재설정</string>
+
+    <!-- App Customize Sheet -->
+    <string name="customize_app_title">앱 사용자 지정</string>
+    <string name="shape_label_fmt">모양: %1$s</string>
+    <string name="app_name_label">앱 이름</string>
+    <string name="icon_shape_label">아이콘 모양</string>
+    <string name="icon_artwork_label">아이콘 이미지</string>
+    <string name="default_icon_button">기본 아이콘</string>
+    <string name="assign_builtin_ios_icon">기본 iOS 아이콘 지정</string>
+    <string name="pick_from_custom_packs">사용자 지정 팩에서 선택</string>
+    <string name="pack_count_fmt">%1$s (%2$d)</string>
+
+    <!-- Lock Screen & Face ID & Notifications -->
+    <string name="swipe_up_to_unlock">위로 쓸어올리거나 탭하여 잠금 해제</string>
+    <string name="face_id_scanning">Face ID</string>
+    <string name="face_id_scanning_dots">Face ID 스캔 중...</string>
+    <string name="face_id_unlocked">잠금 해제됨</string>
+    <string name="lock_screen_torch">손전등</string>
+    <string name="lock_screen_camera">카메라</string>
+    <string name="lock_screen_clear_notifications">지우기</string>
+    <string name="lock_screen_add_reminder">알림 추가</string>
+    <string name="lock_screen_customize">사용자화</string>
+    <string name="customize_lock_screen_title">잠금 화면 사용자화</string>
+    <string name="wallpaper_short">배경화면</string>
+    <string name="lock_note_pill">메모</string>
+    <string name="enter_passcode">암호 입력</string>
+    <string name="os_mobile_label">OS Mobile</string>
+    <string name="padlock_locked_cd">잠김, 탭하여 Face ID</string>
+    <string name="free_storage_short_fmt">%1$.0fG 여유</string>
+    <string name="quick_timer_cd">빠른 타이머</string>
+    <string name="toggle_focus_cd">집중 모드 전환</string>
+    <string name="no_notifications_empty">알림 없음 · + 알림 추가</string>
+    <string name="notif_count_one">알림 1개</string>
+    <string name="notif_count_many_fmt">알림 %1$d개</string>
+    <string name="notif_more_fmt">%1$d개 더 보기</string>
+    <string name="notification_center_title">알림 센터</string>
+    <string name="reminder_chip">알림</string>
+    <string name="collapse_stack_cd">스택 접기</string>
+    <string name="dismiss_notification_cd">알림 지우기</string>
+    <string name="system_media_active">시스템 미디어 활성</string>
+    <string name="new_lock_reminder_title">새 잠금 화면 알림</string>
+    <string name="reminder_title_label">제목</string>
+    <string name="reminder_title_hint">예: 빌드 확인 또는 다시 전화하기</string>
+    <string name="reminder_details_label">세부 정보</string>
+    <string name="reminder_details_hint">선택적 메모</string>
+    <string name="post_status_bar_title">Android 상태 표시줄에도 게시</string>
+    <string name="post_status_bar_granted_sub">실제 Android 알림을 전송합니다</string>
+    <string name="post_status_bar_perm_sub">활성화 시 알림 권한을 요청합니다</string>
+    <string name="notif_channel_name">잠금 화면 알림</string>
+    <string name="notif_channel_desc">OS Launcher 내에서 생성된 알림 및 기기 경고</string>
+    <string name="notif_reminder_default_title">알림</string>
+    <string name="notif_reminder_default_body">탭하여 홈 화면에서 보기</string>
+    <string name="notif_app_reminders">미리 알림</string>
+    <string name="notif_app_clock">시계</string>
+    <string name="notif_timer_running">타이머 실행 중</string>
+    <string name="notif_timer_remaining_fmt">%1$s 남음</string>
+    <string name="notif_time_now">지금</string>
+    <string name="notif_app_focus">집중 모드</string>
+    <string name="notif_focus_on">집중 모드 켜짐</string>
+    <string name="notif_focus_body">홈 화면과 잠금 화면에서 간결한 시각 표시가 활성화되었습니다.</string>
+    <string name="notif_active_label">활성</string>
+    <string name="notif_app_battery">배터리</string>
+    <string name="notif_charging_fmt">충전 중 · %1$d%%</string>
+    <string name="notif_battery_full">배터리가 완전히 충전되었습니다.</string>
+    <string name="notif_battery_connected">기기가 전원에 연결되었습니다.</string>
+    <string name="notif_low_battery_fmt">배터리 부족 · %1$d%%</string>
+    <string name="notif_low_battery_body">집중 모드를 켜거나 충전기를 연결하세요.</string>
+    <string name="notif_quick_note_title">빠른 메모</string>
+    <string name="notif_today_label">오늘</string>
+    <string name="notif_system_label">시스템</string>
+    <string name="notif_storage_avail_fmt">%1$.1f GB 사용 가능</string>
+    <string name="notif_storage_used_fmt">%2$.1f GB 중 %1$.1f GB 사용 · 탭하여 저장 공간 확인</string>
+    <string name="notif_setup_label">설정</string>
+    <string name="notif_default_launcher_title">기본 홈 앱으로 설정</string>
+    <string name="notif_default_launcher_body">잠금을 해제하고 탭하면 홈 버튼을 누를 때 OS Launcher가 자동으로 열립니다.</string>
+
+    <!-- ViewModel Toasts & Pack Names -->
+    <string name="toast_unable_open_app">앱을 열 수 없습니다</string>
+    <string name="toast_importing_pack">아이콘 팩 가져오는 중...</string>
+    <string name="toast_imported_pack_fmt">\"%1$s\" (%2$d개 아이콘) 가져옴</string>
+    <string name="toast_no_png_in_zip">ZIP에서 PNG/WEBP 아이콘을 찾을 수 없습니다</string>
+    <string name="toast_added_images_fmt">%2$s에 %1$d개 아이콘 추가됨</string>
+    <string name="toast_unable_import_images">선택한 이미지를 가져올 수 없습니다</string>
+    <string name="toast_applied_pack_fmt">\"%1$s\" 적용됨</string>
+    <string name="toast_using_default_icons">기본 / iOS 아이콘 사용 중</string>
+    <string name="toast_removed_pack_fmt">\"%1$s\" 삭제됨</string>
+    <string name="toast_custom_icon_applied">사용자 지정 아이콘 적용됨</string>
+    <string name="toast_could_not_load_image">선택한 이미지를 불러올 수 없습니다</string>
+    <string name="toast_restored_default_icon">기본 아이콘 및 이름으로 복원됨</string>
+    <string name="toast_cleared_cache_fmt">%1$.1f MB 캐시 삭제됨</string>
+    <string name="toast_cache_clean">런처 캐시가 이미 비어 있습니다</string>
+    <string name="toast_added_home">홈 화면에 추가됨</string>
+    <string name="toast_already_on_page">이미 이 페이지에 있습니다</string>
+    <string name="toast_already_in_dock">이미 Dock에 있습니다</string>
+    <string name="toast_home_reset">홈 화면 레이아웃 재설정됨</string>
+    <string name="toast_flashlight_unavailable">이 기기에서는 손전등을 사용할 수 없습니다</string>
+    <string name="toast_timer_finished">타이머 종료</string>
+    <string name="toast_camera_unavailable">이 기기에서는 카메라 앱을 사용할 수 없습니다</string>
+    <string name="toast_reminder_added">잠금 화면에 알림이 추가되었습니다</string>
+    <string name="custom_pack_default_name_fmt">사용자 팩 %1$d</string>
+    <string name="imported_icon_pack_fallback">가져온 아이콘 팩</string>
+
+    <!-- VIP Lifetime One-Time Purchase -->
+    <string name="vip_badge">VIP</string>
+    <string name="vip_lifetime_badge">VIP 평생 소장</string>
+    <string name="vip_card_title">OS Launcher VIP</string>
+    <string name="vip_card_subtitle_locked">사용자 지정 아이콘 팩, 럭셔리 글래스, 모양 및 잠금 화면 스튜디오 잠금 해제</string>
+    <string name="vip_card_subtitle_unlocked">VIP 평생 이용 활성 · 모든 Pro 팩, 글래스 스타일 및 모양 잠금 해제됨</string>
+    <string name="vip_upgrade_button">업그레이드</string>
+    <string name="vip_manage_button">활성</string>
+    <string name="vip_sheet_title">OS Launcher VIP</string>
+    <string name="vip_sheet_subtitle">단 한 번 결제로 모든 Pro 사용자 지정 기능을 평생 잠금 해제하세요. 구독 없음.</string>
+    <string name="vip_one_time_pill">1회성 결제</string>
+    <string name="vip_unlocked_banner_title">VIP 평생 소장 잠금 해제됨</string>
+    <string name="vip_unlocked_banner_desc">감사합니다! 모든 사용자 지정 아이콘 팩, 유리 마감, 모양 및 잠금 화면 스타일이 활성화되었습니다.</string>
+    <string name="vip_perk_icon_packs_title">사용자 지정 아이콘 팩 (.ZIP 및 사진)</string>
+    <string name="vip_perk_icon_packs_desc">ZIP 아이콘 팩, 사진 세트 및 설치된 Play 아이콘 테마 가져오기</string>
+    <string name="vip_perk_glass_wallpapers_title">럭셔리 리퀴드 글래스 및 배경화면</string>
+    <string name="vip_perk_glass_wallpapers_desc">리퀴드 다크, 프로스트, 글래스 아이콘 및 사용자 지정 사진 배경화면 잠금 해제</string>
+    <string name="vip_perk_shapes_artwork_title">Pro 모양 및 앱별 맞춤 이미지</string>
+    <string name="vip_perk_shapes_artwork_desc">보석, 물방울, 나뭇잎 모양 및 앱별 맞춤 아트워크 잠금 해제</string>
+    <string name="vip_perk_lock_screen_title">잠금 화면 Pro 스튜디오 및 암호</string>
+    <string name="vip_perk_lock_screen_desc">에디토리얼 및 리퀴드 글래스 시계, 맞춤 색상 및 4자리 암호 잠금</string>
+    <string name="vip_buy_button_fmt">VIP 평생권 구매 · %1$s</string>
+    <string name="vip_buy_button_generic">VIP 평생권 구매</string>
+    <string name="vip_restore_button">구매 복원</string>
+    <string name="vip_retry_store_button">스토어 다시 연결</string>
+    <string name="vip_store_loading">Google Play 스토어에 연결 중...</string>
+    <string name="vip_billing_unavailable">이 기기에서는 Google Play 결제를 사용할 수 없습니다. 구매 또는 복원하려면 Google Play에서 설치하세요.</string>
+    <string name="vip_product_not_configured">1회성 상품 \"os_launcher_vip_lifetime\"이 Play Console 활성화를 기다리는 중입니다.</string>
+    <string name="vip_billing_error">Play 스토어 요청을 완료할 수 없습니다. 다시 시도해 주세요.</string>
+    <string name="vip_billing_connecting">Google Play에 연결 중...</string>
+    <string name="vip_purchase_cancelled">구매가 취소되었습니다</string>
+    <string name="vip_purchase_pending">Google Play 승인 대기 중</string>
+    <string name="vip_unlocked_toast">VIP 평생권이 잠금 해제되었습니다!</string>
+    <string name="vip_no_purchases_found">이 Google 계정에서 이전 VIP 구매 내역을 찾을 수 없습니다</string>
+    <string name="vip_required_toast">이 기능을 사용하려면 VIP 평생권이 필요합니다</string>
+</resources>

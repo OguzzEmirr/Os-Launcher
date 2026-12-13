@@ -1,0 +1,410 @@
+<resources>
+    <string name="app_name">OS Launcher</string>
+
+    <!-- Common -->
+    <string name="search_placeholder">Buscar</string>
+    <string name="done_button">Listo</string>
+    <string name="cancel_button">Cancelar</string>
+    <string name="save_button">Guardar</string>
+    <string name="off_button">Desactivado</string>
+    <string name="add_button">Añadir</string>
+    <string name="open_button">Abrir</string>
+    <string name="clear_button">Borrar</string>
+    <string name="default_button">Predeterminado</string>
+    <string name="reset_all_button">Restablecer todo</string>
+    <string name="delete_button">Eliminar</string>
+
+    <!-- Categories -->
+    <string name="cat_social">Social</string>
+    <string name="cat_productivity">Productividad y Finanzas</string>
+    <string name="cat_entertainment">Entretenimiento</string>
+    <string name="cat_creativity">Creatividad</string>
+    <string name="cat_utilities">Utilidades</string>
+    <string name="cat_games">Juegos</string>
+    <string name="cat_information">Información y Lectura</string>
+    <string name="cat_shopping">Compras y Comida</string>
+    <string name="cat_other">Otros</string>
+
+    <!-- Glass Styles & Icon Finishes & Shapes -->
+    <string name="glass_clear_name">Cristal Líquido</string>
+    <string name="glass_clear_short">Claro</string>
+    <string name="glass_clear_sub">Cristal translúcido con bordes especulares brillantes</string>
+    <string name="glass_dark_name">Líquido Oscuro</string>
+    <string name="glass_dark_short">Oscuro</string>
+    <string name="glass_dark_sub">Cristal obsidiana ahumado para mayor contraste</string>
+    <string name="glass_light_name">Líquido Escarchado</string>
+    <string name="glass_light_short">Escarcha</string>
+    <string name="glass_light_sub">Cristal perlado esmerilado brillante</string>
+
+    <string name="icon_finish_vivid">iOS Vivo</string>
+    <string name="icon_finish_liquid">Cristal Líquido</string>
+
+    <string name="shape_squircle">Superelipse</string>
+    <string name="shape_circle">Círculo</string>
+    <string name="shape_rounded">Redondeado</string>
+    <string name="shape_gem">Gema</string>
+    <string name="shape_teardrop">Lágrima</string>
+    <string name="shape_leaf">Hoja</string>
+    <string name="shape_global_fmt">Global (%1$s)</string>
+
+    <!-- Widgets -->
+    <string name="widget_weather_name">Reloj y Estado Cupertino</string>
+    <string name="widget_weather_desc">Hora en vivo, fecha, batería y estado de Enfoque</string>
+    <string name="widget_media_name">Reproduciendo</string>
+    <string name="widget_media_desc">Controla la música del sistema desde el Inicio</string>
+    <string name="widget_calendar_name">Calendario</string>
+    <string name="widget_calendar_desc">Día actual, fecha y vista mensual</string>
+    <string name="widget_battery_name">Baterías</string>
+    <string name="widget_battery_desc">Anillo de energía en vivo y estado de carga</string>
+    <string name="widget_storage_name">Almacenamiento</string>
+    <string name="widget_storage_desc">Capacidad interna y espacio disponible</string>
+    <string name="widget_photos_name">Fotos Aleatorias</string>
+    <string name="widget_photos_desc">Tarjeta de galería seleccionada en tu pantalla</string>
+    <string name="widget_notes_name">Notas Rápidas</string>
+    <string name="widget_notes_desc">Lista de tareas interactiva en la pantalla de inicio</string>
+
+    <!-- Wallpapers -->
+    <string name="wallpaper_aurora">Ondas de Seda</string>
+    <string name="wallpaper_sunset">Dunas Doradas</string>
+    <string name="wallpaper_emerald">Aurora Alpina</string>
+    <string name="wallpaper_titanium">Titanio Espacial</string>
+    <string name="wallpaper_custom">Personalizado</string>
+    <string name="home_wallpaper_cd">Fondo de pantalla de inicio</string>
+    <string name="lock_wallpaper_cd">Fondo de pantalla de bloqueo</string>
+
+    <!-- Lock Clock & Notifications Modes -->
+    <string name="clock_style_classic">Clásico</string>
+    <string name="clock_style_editorial">Editorial</string>
+    <string name="clock_style_rounded">Redondeado</string>
+    <string name="clock_style_liquid">Cristal Líquido</string>
+    <string name="clock_tint_crystal">Cristal</string>
+    <string name="clock_tint_sky">Cielo</string>
+    <string name="clock_tint_gold">Oro</string>
+    <string name="clock_tint_aurora">Aurora</string>
+    <string name="clock_tint_rose">Rosa</string>
+    <string name="notif_mode_stack">Pila</string>
+    <string name="notif_mode_list">Lista</string>
+    <string name="notif_mode_count">Contador</string>
+
+    <!-- Built-in iOS Icons -->
+    <string name="ios_icon_safari">Safari</string>
+    <string name="ios_icon_app_store">App Store</string>
+    <string name="ios_icon_phone">Teléfono</string>
+    <string name="ios_icon_messages">Mensajes</string>
+    <string name="ios_icon_contacts">Contactos</string>
+    <string name="ios_icon_camera">Cámara</string>
+    <string name="ios_icon_photos">Fotos</string>
+    <string name="ios_icon_mail">Mail</string>
+    <string name="ios_icon_maps">Mapas</string>
+    <string name="ios_icon_calendar">Calendario</string>
+    <string name="ios_icon_clock">Reloj</string>
+    <string name="ios_icon_notes">Notas</string>
+    <string name="ios_icon_files">Archivos</string>
+    <string name="ios_icon_calculator">Calculadora</string>
+    <string name="ios_icon_settings">Ajustes</string>
+    <string name="ios_icon_music">Música</string>
+    <string name="ios_icon_voice_memos">Notas de Voz</string>
+    <string name="ios_icon_tv">TV</string>
+    <string name="ios_icon_weather">Tiempo</string>
+    <string name="ios_icon_health">Salud</string>
+    <string name="ios_icon_translate">Traducir</string>
+    <string name="ios_icon_native">Nativo</string>
+
+    <!-- Default Layout & Notes -->
+    <string name="default_quick_note_1">Mantén pulsado un icono para editar nombre, forma o icono</string>
+    <string name="default_quick_note_2">Desliza hacia abajo para Búsqueda Spotlight y Calculadora</string>
+    <string name="default_quick_note_3">Desliza a la derecha para ver la Biblioteca de Apps</string>
+    <string name="default_folder_utilities">Utilidades</string>
+    <string name="default_folder_title">Carpeta</string>
+
+    <!-- Home Screen, Dock & Island -->
+    <string name="spotlight_search_cd">Búsqueda Spotlight</string>
+    <string name="app_library_page_cd">Página Biblioteca de Apps</string>
+    <string name="dock_empty_hint">Mantén pulsada una app para fijarla al Dock</string>
+    <string name="os_settings_label">Ajustes OS</string>
+    <string name="remove_item_cd">Quitar %1$s</string>
+    <string name="remove_folder_cd">Quitar carpeta</string>
+    <string name="remove_widget_cd">Quitar %1$s</string>
+    <string name="add_widget_short">Widget</string>
+    <string name="add_widget_button">Añadir Widget</string>
+    <string name="open_control_center_cd">Abrir Centro de Control</string>
+    <string name="battery_percent_cd">Batería %1$d%%</string>
+    <string name="active_timer_cd">Temporizador activo</string>
+    <string name="focus_active_cd">Enfoque activo</string>
+    <string name="focus_label">Enfoque</string>
+    <string name="charging_label">Cargando</string>
+    <string name="quick_timer_title">Temporizador Rápido</string>
+    <string name="dynamic_island_title">Dynamic Island</string>
+    <string name="date_battery_fmt">%1$s · %2$d%% Batería</string>
+    <string name="stop_timer_cd">Detener temporizador</string>
+    <string name="lock_screen_title">Pantalla de Bloqueo</string>
+    <string name="media_playback_title">Reproducción Multimedia</string>
+    <string name="timer_1m_label">Temporizador 1m</string>
+    <string name="torch_label">Linterna</string>
+    <string name="setup_label">Ajustes</string>
+
+    <!-- Control Center -->
+    <string name="control_center_title">Centro de Control</string>
+    <string name="battery_status_fmt">%1$d%% Batería</string>
+    <string name="battery_charging_suffix"> · Cargando</string>
+    <string name="close_control_center_cd">Cerrar Centro de Control</string>
+    <string name="wifi_label">Wi-Fi</string>
+    <string name="bluetooth_label">Bluetooth</string>
+    <string name="system_label">Sistema</string>
+    <string name="launcher_label">Lanzador</string>
+    <string name="media_playing_status">Reproduciendo</string>
+    <string name="media_paused_status">En pausa</string>
+    <string name="previous_cd">Anterior</string>
+    <string name="play_pause_cd">Reproducir o Pausar</string>
+    <string name="next_cd">Siguiente</string>
+    <string name="display_brightness_cd">Brillo de Pantalla</string>
+    <string name="media_volume_cd">Volumen Multimedia</string>
+    <string name="focus_mode_cd">Modo Enfoque</string>
+    <string name="focus_active_state">Activo</string>
+    <string name="focus_off_state">Desactivado</string>
+    <string name="liquid_glass_wallpapers">Cristal Líquido y Fondos</string>
+    <string name="wallpapers_launcher_settings_cd">Fondos y Ajustes del Lanzador</string>
+
+    <!-- Spotlight Search -->
+    <string name="spotlight_hint">Buscar apps, cálculos (24*7) o en la web</string>
+    <string name="spotlight_suggested_apps">APPS SUGERIDAS</string>
+    <string name="spotlight_calc_cd">Resultado de cálculo</string>
+    <string name="spotlight_search_web_fmt">Buscar \"%1$s\" en la web</string>
+    <string name="spotlight_search_web_cd">Buscar en la web</string>
+
+    <!-- App Library -->
+    <string name="app_library_title">Biblioteca de Apps</string>
+    <string name="app_library_search_hint">Biblioteca de Apps</string>
+    <string name="search_app_library_cd">Buscar en Biblioteca de Apps</string>
+    <string name="clear_search_cd">Borrar búsqueda</string>
+    <string name="show_category_folders_cd">Mostrar carpetas por categoría</string>
+    <string name="show_alpha_list_cd">Mostrar lista alfabética</string>
+    <string name="category_count_fmt">%1$s (%2$d)</string>
+
+    <!-- Folder & Context Menu -->
+    <string name="folder_hint">Toca el título para renombrar · Mantén pulsado para sacar</string>
+    <string name="edit_home_screen">Editar Pantalla de Inicio</string>
+    <string name="customize_app_icon">Personalizar Icono y Nombre</string>
+    <string name="move_earlier">Mover Antes</string>
+    <string name="move_later">Mover Después</string>
+    <string name="move_to_dock">Mover al Dock</string>
+    <string name="create_folder">Mover a Nueva Carpeta</string>
+    <string name="add_to_folder_fmt">Añadir a \"%1$s\"</string>
+    <string name="move_to_page_fmt">Mover a Página %1$d</string>
+    <string name="app_info">Información de la App</string>
+    <string name="remove_from_home">Quitar del Inicio</string>
+    <string name="uninstall_app">Desinstalar</string>
+    <string name="move_to_home_screen">Mover a Pantalla de Inicio</string>
+    <string name="remove_from_dock">Quitar del Dock</string>
+    <string name="add_to_home_screen">Añadir a Pantalla de Inicio</string>
+    <string name="pin_to_dock">Fijar al Dock</string>
+    <string name="remove_folder_menu">Eliminar Carpeta</string>
+    <string name="remove_widget_menu">Quitar Widget</string>
+
+    <!-- Widget Gallery & Widgets -->
+    <string name="widgets_title">Widgets</string>
+    <string name="widgets_subtitle">Toca cualquier widget para añadirlo a tu página actual.</string>
+    <string name="add_widget_cd_fmt">Añadir %1$s</string>
+    <string name="focus_on_pill">Enfoque Activo</string>
+    <string name="tap_focus_pill">Enfoque</string>
+    <string name="wifi_connected_label">Wi-Fi Conectado</string>
+    <string name="offline_label">Sin conexión</string>
+    <string name="media_controls_title">Controles Multimedia</string>
+    <string name="media_controls_hint">Toca los controles para reproducir, pausar o saltar</string>
+    <string name="memories_tag">RECUERDOS</string>
+    <string name="device_power_label">Energía del Dispositivo</string>
+    <string name="storage_free_fmt">%1$.1f GB libres</string>
+    <string name="storage_used_total_fmt">%1$.1f / %2$.0f GB usados</string>
+    <string name="notes_widget_title">Notas</string>
+    <string name="notes_pending_fmt">%1$d pendientes</string>
+    <string name="toggle_note_cd">Marcar nota</string>
+    <string name="delete_note_cd">Eliminar nota</string>
+    <string name="notes_placeholder">Añadir recordatorio rápido...</string>
+    <string name="save_reminder_cd">Guardar recordatorio</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">Ajustes de OS Launcher</string>
+    <string name="wallpaper_settings">Fondo y Ajustes</string>
+    <string name="active_default_launcher">Lanzador Predeterminado Activo</string>
+    <string name="set_default_launcher">Establecer como Inicio Predeterminado</string>
+    <string name="active_default_launcher_sub">Al pulsar el botón Inicio volverás aquí</string>
+    <string name="set_default_launcher_sub">Toca para hacer de OS Launcher tu pantalla principal</string>
+    <string name="lock_screen_face_id_title">Pantalla de Bloqueo y Face ID</string>
+    <string name="lock_now_button">Bloquear</string>
+    <string name="show_lock_screen_launch">Mostrar Bloqueo al Iniciar</string>
+    <string name="show_lock_screen_launch_sub">Iniciar en Pantalla de Bloqueo iOS con animación Face ID</string>
+    <string name="lock_screen_widgets">Widgets en Bloqueo</string>
+    <string name="lock_screen_widgets_sub">Mostrar Batería, Almacenamiento, Temporizador y Enfoque</string>
+    <string name="clock_font_style">Estilo de Reloj</string>
+    <string name="optional_passcode_label">Código Opcional de 4 Dígitos</string>
+    <string name="icon_packs_title">Paquetes de Iconos</string>
+    <string name="icon_packs_shapes_title">Paquetes de Iconos y Formas</string>
+    <string name="import_zip_pack">Importar .ZIP</string>
+    <string name="import_images_pack">Importar Imágenes</string>
+    <string name="builtin_ios_pack">Paquete de Iconos iOS Integrado</string>
+    <string name="system_android_icons">Iconos Android del Sistema</string>
+    <string name="default_icon_set_sub">Conjunto predeterminado del lanzador</string>
+    <string name="pack_zip_fmt">Paquete ZIP · %1$d iconos</string>
+    <string name="pack_images_fmt">Paquete de Imágenes · %1$d iconos</string>
+    <string name="pack_installed_fmt">Tema Instalado · %1$d iconos</string>
+    <string name="active_pack_cd">Paquete activo</string>
+    <string name="delete_pack_cd">Eliminar paquete de iconos</string>
+    <string name="global_icon_shape">Forma Global de Iconos</string>
+    <string name="tap_app_customize_hint">Toca una app para editar su icono, forma o nombre</string>
+    <string name="phone_storage_title">Almacenamiento del Teléfono</string>
+    <string name="storage_detail_fmt">%1$.1f GB usados de %2$.1f GB · Datos %3$.1f MB (Caché %4$.1f MB)</string>
+    <string name="clear_cache_button">Limpiar Caché</string>
+    <string name="free_up_space">Liberar Espacio</string>
+    <string name="wallpapers_title">Fondos de Pantalla</string>
+    <string name="choose_photo">Elegir Foto</string>
+    <string name="liquid_glass_material">Material Cristal Líquido</string>
+    <string name="icon_finish_title">Acabado de Iconos</string>
+    <string name="ios_icon_pack_title">Paquete de Iconos iOS</string>
+    <string name="ios_icon_pack_sub">Safari, App Store, Mail, Fotos, Mensajes y más</string>
+    <string name="ios_app_names_title">Nombres de Apps iOS</string>
+    <string name="ios_app_names_sub">Mostrar Safari, App Store y Fotos en lugar de nombres Android</string>
+    <string name="show_app_labels_title">Mostrar Etiquetas</string>
+    <string name="show_app_labels_sub">Mostrar nombres bajo los iconos de inicio</string>
+    <string name="home_grid_density">Densidad de Cuadrícula</string>
+    <string name="icons_per_row_fmt">%1$d iconos por fila</string>
+    <string name="grid_cols_fmt">%1$dx</string>
+    <string name="edit_home_button">Editar Inicio</string>
+    <string name="reset_home_layout">Restablecer Diseño de Inicio</string>
+
+    <!-- App Customize Sheet -->
+    <string name="customize_app_title">Personalizar App</string>
+    <string name="shape_label_fmt">Forma: %1$s</string>
+    <string name="app_name_label">Nombre de la App</string>
+    <string name="icon_shape_label">Forma del Icono</string>
+    <string name="icon_artwork_label">Imagen del Icono</string>
+    <string name="default_icon_button">Icono Predeterminado</string>
+    <string name="assign_builtin_ios_icon">Asignar Icono iOS Integrado</string>
+    <string name="pick_from_custom_packs">Elegir de Paquetes Personalizados</string>
+    <string name="pack_count_fmt">%1$s (%2$d)</string>
+
+    <!-- Lock Screen & Face ID & Notifications -->
+    <string name="swipe_up_to_unlock">Desliza hacia arriba o toca para desbloquear</string>
+    <string name="face_id_scanning">Face ID</string>
+    <string name="face_id_scanning_dots">Escaneando Face ID...</string>
+    <string name="face_id_unlocked">Desbloqueado</string>
+    <string name="lock_screen_torch">Linterna</string>
+    <string name="lock_screen_camera">Cámara</string>
+    <string name="lock_screen_clear_notifications">Borrar</string>
+    <string name="lock_screen_add_reminder">Añadir Recordatorio</string>
+    <string name="lock_screen_customize">Personalizar</string>
+    <string name="customize_lock_screen_title">Personalizar Bloqueo</string>
+    <string name="wallpaper_short">Fondo</string>
+    <string name="lock_note_pill">Nota</string>
+    <string name="enter_passcode">Introduce el Código</string>
+    <string name="os_mobile_label">OS Móvil</string>
+    <string name="padlock_locked_cd">Bloqueado, toca para Face ID</string>
+    <string name="free_storage_short_fmt">%1$.0fG libre</string>
+    <string name="quick_timer_cd">Temporizador Rápido</string>
+    <string name="toggle_focus_cd">Alternar Enfoque</string>
+    <string name="no_notifications_empty">Sin Notificaciones · + Añadir Recordatorio</string>
+    <string name="notif_count_one">1 Notificación</string>
+    <string name="notif_count_many_fmt">%1$d Notificaciones</string>
+    <string name="notif_more_fmt">+%1$d más</string>
+    <string name="notification_center_title">Centro de Notificaciones</string>
+    <string name="reminder_chip">Recordatorio</string>
+    <string name="collapse_stack_cd">Contraer pila</string>
+    <string name="dismiss_notification_cd">Descartar notificación</string>
+    <string name="system_media_active">Multimedia Activa</string>
+    <string name="new_lock_reminder_title">Nuevo Recordatorio en Bloqueo</string>
+    <string name="reminder_title_label">Título</string>
+    <string name="reminder_title_hint">ej. Revisar compilación o llamar</string>
+    <string name="reminder_details_label">Detalles</string>
+    <string name="reminder_details_hint">Nota opcional del recordatorio</string>
+    <string name="post_status_bar_title">Enviar también a la barra de estado</string>
+    <string name="post_status_bar_granted_sub">Publica una notificación real de Android</string>
+    <string name="post_status_bar_perm_sub">Solicita permiso de notificaciones si se activa</string>
+    <string name="notif_channel_name">Recordatorios de Bloqueo</string>
+    <string name="notif_channel_desc">Recordatorios y alertas creados dentro de OS Launcher</string>
+    <string name="notif_reminder_default_title">Recordatorio</string>
+    <string name="notif_reminder_default_body">Toca para ver en Pantalla de Inicio</string>
+    <string name="notif_app_reminders">Recordatorios</string>
+    <string name="notif_app_clock">Reloj</string>
+    <string name="notif_timer_running">Temporizador en Marcha</string>
+    <string name="notif_timer_remaining_fmt">%1$s restante</string>
+    <string name="notif_time_now">ahora</string>
+    <string name="notif_app_focus">Enfoque</string>
+    <string name="notif_focus_on">Modo Enfoque Activado</string>
+    <string name="notif_focus_body">Indicadores mínimos activos en Inicio y Bloqueo.</string>
+    <string name="notif_active_label">Activo</string>
+    <string name="notif_app_battery">Batería</string>
+    <string name="notif_charging_fmt">Cargando · %1$d%%</string>
+    <string name="notif_battery_full">La batería está completamente cargada.</string>
+    <string name="notif_battery_connected">Dispositivo conectado a la corriente.</string>
+    <string name="notif_low_battery_fmt">Batería Baja · %1$d%%</string>
+    <string name="notif_low_battery_body">Activa Enfoque o conecta un cargador.</string>
+    <string name="notif_quick_note_title">Nota Rápida</string>
+    <string name="notif_today_label">Hoy</string>
+    <string name="notif_system_label">Sistema</string>
+    <string name="notif_storage_avail_fmt">%1$.1f GB Disponibles</string>
+    <string name="notif_storage_used_fmt">%1$.1f GB usados de %2$.1f GB · Toca para inspeccionar</string>
+    <string name="notif_setup_label">Configuración</string>
+    <string name="notif_default_launcher_title">Usar como Inicio Predeterminado</string>
+    <string name="notif_default_launcher_body">Desbloquea y toca para abrir OS Launcher automáticamente al pulsar Inicio.</string>
+
+    <!-- ViewModel Toasts & Pack Names -->
+    <string name="toast_unable_open_app">No se puede abrir la app</string>
+    <string name="toast_importing_pack">Importando paquete de iconos...</string>
+    <string name="toast_imported_pack_fmt">\"%1$s\" importado (%2$d iconos)</string>
+    <string name="toast_no_png_in_zip">No se encontraron iconos PNG/WEBP en el ZIP</string>
+    <string name="toast_added_images_fmt">Se añadieron %1$d iconos a %2$s</string>
+    <string name="toast_unable_import_images">No se pudieron importar las imágenes seleccionadas</string>
+    <string name="toast_applied_pack_fmt">\"%1$s\" aplicado</string>
+    <string name="toast_using_default_icons">Usando iconos predeterminados / iOS</string>
+    <string name="toast_removed_pack_fmt">\"%1$s\" eliminado</string>
+    <string name="toast_custom_icon_applied">Icono personalizado aplicado</string>
+    <string name="toast_could_not_load_image">No se pudo cargar la imagen seleccionada</string>
+    <string name="toast_restored_default_icon">Icono y nombre predeterminados restaurados</string>
+    <string name="toast_cleared_cache_fmt">%1$.1f MB de caché liberados</string>
+    <string name="toast_cache_clean">La caché del lanzador ya está limpia</string>
+    <string name="toast_added_home">Añadido a Pantalla de Inicio</string>
+    <string name="toast_already_on_page">Ya está en esta página</string>
+    <string name="toast_already_in_dock">Ya está en el Dock</string>
+    <string name="toast_home_reset">Diseño de inicio restablecido</string>
+    <string name="toast_flashlight_unavailable">Linterna no disponible en este dispositivo</string>
+    <string name="toast_timer_finished">Temporizador finalizado</string>
+    <string name="toast_camera_unavailable">Cámara no disponible en este dispositivo</string>
+    <string name="toast_reminder_added">Recordatorio añadido a Pantalla de Bloqueo</string>
+    <string name="custom_pack_default_name_fmt">Paquete %1$d</string>
+    <string name="imported_icon_pack_fallback">Paquete Importado</string>
+
+    <!-- VIP Lifetime One-Time Purchase -->
+    <string name="vip_badge">VIP</string>
+    <string name="vip_lifetime_badge">VIP DE POR VIDA</string>
+    <string name="vip_card_title">OS Launcher VIP</string>
+    <string name="vip_card_subtitle_locked">Desbloquea paquetes de iconos, cristal de lujo, formas y estudio de bloqueo</string>
+    <string name="vip_card_subtitle_unlocked">VIP de por vida activo · Todos los paquetes, estilos y formas desbloqueados</string>
+    <string name="vip_upgrade_button">Mejorar</string>
+    <string name="vip_manage_button">Activo</string>
+    <string name="vip_sheet_title">OS Launcher VIP</string>
+    <string name="vip_sheet_subtitle">Paga una vez y desbloquea cada función Pro para siempre. Sin suscripciones.</string>
+    <string name="vip_one_time_pill">COMPRA ÚNICA</string>
+    <string name="vip_unlocked_banner_title">VIP de Por Vida Desbloqueado</string>
+    <string name="vip_unlocked_banner_desc">¡Gracias! Todos los paquetes de iconos, acabados de cristal, formas y estilos están activos.</string>
+    <string name="vip_perk_icon_packs_title">Paquetes de Iconos (.ZIP y Fotos)</string>
+    <string name="vip_perk_icon_packs_desc">Importa paquetes ZIP, fotos y temas de iconos instalados de Play</string>
+    <string name="vip_perk_glass_wallpapers_title">Cristal Líquido de Lujo y Fondos</string>
+    <string name="vip_perk_glass_wallpapers_desc">Desbloquea Líquido Oscuro, Escarchado, iconos de cristal y fotos personalizadas</string>
+    <string name="vip_perk_shapes_artwork_title">Formas Pro y Arte Personalizado</string>
+    <string name="vip_perk_shapes_artwork_desc">Desbloquea formas Gema, Lágrima y Hoja además de iconos propios por app</string>
+    <string name="vip_perk_lock_screen_title">Estudio Pro de Bloqueo y Código</string>
+    <string name="vip_perk_lock_screen_desc">Números Editorial y Cristal Líquido, tonos personalizados y código de 4 dígitos</string>
+    <string name="vip_buy_button_fmt">Comprar VIP de Por Vida · %1$s</string>
+    <string name="vip_buy_button_generic">Comprar VIP de Por Vida</string>
+    <string name="vip_restore_button">Restaurar Compra</string>
+    <string name="vip_retry_store_button">Reintentar Conexión</string>
+    <string name="vip_store_loading">Conectando con Google Play Store...</string>
+    <string name="vip_billing_unavailable">Google Play Billing no está disponible en este dispositivo. Instala desde Google Play para comprar o restaurar VIP.</string>
+    <string name="vip_product_not_configured">El producto único \"os_launcher_vip_lifetime\" espera activación en Play Console.</string>
+    <string name="vip_billing_error">No se pudo completar la solicitud de Play Store. Inténtalo de nuevo.</string>
+    <string name="vip_billing_connecting">Conectando con Google Play...</string>
+    <string name="vip_purchase_cancelled">Compra cancelada</string>
+    <string name="vip_purchase_pending">Compra pendiente de aprobación en Google Play</string>
+    <string name="vip_unlocked_toast">¡VIP de Por Vida desbloqueado!</string>
+    <string name="vip_no_purchases_found">No se encontró ninguna compra VIP anterior en esta cuenta</string>
+    <string name="vip_required_toast">Se requiere VIP de Por Vida para esta función</string>
+</resources>
