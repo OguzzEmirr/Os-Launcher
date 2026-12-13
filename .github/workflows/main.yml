@@ -1,0 +1,27 @@
+name: Android APK Olustur
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: JDK 17 Kurulumu
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+      - name: Gradle İzinleri
+        run: chmod +x gradlew
+      - name: Debug APK Derle
+        run: ./gradlew assembleDebug
+      - name: APK Dosyasını Yükle
+        uses: actions/upload-artifact@v4
+        with:
+          name: OS-Launcher-APK
+          path: app/build/outputs/apk/debug/app-debug.apk
+          
